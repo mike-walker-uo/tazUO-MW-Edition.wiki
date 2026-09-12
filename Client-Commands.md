@@ -1,0 +1,305 @@
+# Client Commands
+
+TazUO MW Edition provides 225 built-in chat commands. Enter a command in the in-game chat box with a leading `-`.
+
+Examples: `-commands`, `-help bandage`, `-autobandage on`, `-effects off`.
+
+- Use `-commands` to open the searchable command palette.
+- Use `-help` to list commands in chat, or `-help <text>` to filter them.
+- Run a command without arguments when you need its current state or usage guidance.
+- User-created command aliases are profile-specific and are not listed here.
+- Disabled Legion/Python scripting commands are not included.
+
+## Command reference
+
+### Bandage
+
+| Command and usage | Description |
+| --- | --- |
+| `-autobandage on\|off\|<pct>` | Auto-bandage player on low HP. |
+| `-bandage` | Use a bandage on yourself immediately. |
+| `-bandageopts` | Open the bandage options gump. |
+| `-bandagetimer on\|off\|<seconds>` | Toggle the on-screen bandage cooldown timer or set its duration. |
+| `-extbandage pick\|clear\|on\|off` | Auto-bandage an external target (party/ally). |
+| `-petbandage on\|off\|<pct>` | Auto-bandage pets within 2 tiles. |
+
+### Heal/Buff
+
+| Command and usage | Description |
+| --- | --- |
+| `-autobuff on\|off` | Auto-recast buffs when they expire. |
+| `-autopot on\|off` | Auto-drink potions on threshold. |
+| `-drink <heal\|cure\|refresh\|...>` | Drink a potion by name. |
+| `-emergencyheal` | Trigger the emergency heal macro. |
+| `-finishlow on\|off` | Finish low-HP enemies automatically. |
+| `-fullhptoast on\|off` | Toast when reaching full HP after combat. |
+| `-healbutton on\|off` | Toggle a quick heal button on the player floater. |
+| `-healpulse on\|off` | Green pulse ring on heal received. |
+| `-lowhp on\|off\|<pct>` | Low-HP screen tint toggle. |
+| `-poisoncure on\|off` | Auto-cure poison. |
+
+### Combat
+
+| Command and usage | Description |
+| --- | --- |
+| `-arrowline on\|off` | Draw a green line to tracking arrows. |
+| `-attackenemy` | Attack nearest hostile. |
+| `-autohit on\|off` | Auto-attack current target. |
+| `-cast <spell name>` | Cast a spell by name. |
+| `-combatstate on\|off` | Show in/out of combat indicator. |
+| `-dmgnum on\|off` | Toggle floating damage numbers. |
+| `-dmgsourceline on\|off` | Draw a line from incoming damage source. |
+| `-hitflash on\|off` | Brief red flash on incoming hit. |
+| `-hostileline on\|off` | Draw a line to the nearest hostile. |
+| `-hptint on\|off` | Tint mobs based on remaining HP%. |
+| `-lastdamage` | Show last damage taken. |
+| `-lastenemy` | Re-target last attacked enemy. |
+| `-reflectcount on\|off` | Track magic reflection charges. |
+| `-smartcast on\|off` | Smart-cast: auto-target last enemy after cast. |
+| `-targetenemy` | Pick a new enemy target. |
+| `-targetingyou on\|off` | Show an aura over mobs targeting you. |
+| `-warborder on\|off` | Red border around viewport in war mode. |
+
+### Pets
+
+| Command and usage | Description |
+| --- | --- |
+| `-claim` | Claim stabled pets. |
+| `-petbar` | Open pet command bar (Kill/Guard/Follow/...). |
+| `-petcome` | Pet come command. |
+| `-petfollow` | Pet follow command. |
+| `-petguard` | Pet guard command. |
+| `-pethp on\|off` | Show pet HP bars overhead. |
+| `-petkill` | Pet kill command. |
+| `-petloyalty` | Show pet loyalty status. |
+| `-petpanel` | Open the pet status panel. |
+| `-petstay` | Pet stay command. |
+| `-petstop` | Pet stop command. |
+| `-petwatch on\|off` | Watch a pet's HP and alert on low. |
+| `-stable` | Open nearest stable master. |
+
+### Loot
+
+| Command and usage | Description |
+| --- | --- |
+| `-autoclosecorpse on\|off` | Auto-close empty corpses. |
+| `-corpsefade on\|off` | Fade looted corpses out. |
+| `-hidetrash on\|off` | Hide items matching trash filter. |
+| `-loothistory` | Show recent loot history. |
+| `-quickloot` | Open nearest corpse + Take All. |
+| `-trash` | Open/configure trash bag. |
+
+### UI
+
+| Command and usage | Description |
+| --- | --- |
+| `-aggrobars on\|off` | Aggressor healthbars. |
+| `-castbar on\|off` | Spell cast progress bar. |
+| `-cdhud on\|off` | Cooldown HUD toggle. |
+| `-compactbars on\|off` | Compact party/pet healthbars. |
+| `-compass on\|off` | Toggle compass overlay. |
+| `-damagetracker` | Open damage tracker gump. |
+| `-dressagent <dress\|undress> \"<config name>\"` | Dress or undress using a named Dress Agent configuration. |
+| `-friendsfloater` | Open friends list floater. |
+| `-globalchat` | Open global chat. |
+| `-guildchat` | Open guild chat. |
+| `-gumptheme [minimal\|classic\|stone\|wood\|dark\|royal\|forest\|dungeon\|water\|snow\|heartwood\|termur\|kotl\|tazuo\|britannia\|trinsic\|minoc\|blackthorn\|obsidian\|doom\|midnight\|necropolis\|next]` | Theme supported utility, HUD, tracker, grid-container, journal and modern chat gumps. |
+| `-musicmode original\|new\|mixed\|rescan` | Choose original/new/mixed music, or scan Music/Digital for newly added MP3s. |
+| `-musicplayer` | Open or close the auto-started music/radio player with playlist favorites; login starts in mini layout. |
+| `-openjournal` | Open journal. |
+| `-options` | Open modern options gump. |
+| `-optlink <name>` | Jump to a specific options page. |
+| `-paperdoll` | Open paperdoll. |
+| `-partyhud on\|off` | Show or hide the compact party HUD. |
+| `-perfhud on\|off` | Performance HUD (FPS/ping/GC). |
+| `-pinghud on\|off` | Ping display HUD. |
+| `-playerinfo` | Open player info floater. |
+| `-spellbook` | Open spellbook. |
+| `-summary` | Show session summary. |
+| `-timerhud on\|off` | Generic countdown HUD. |
+| `-toast <text>` | Show a test toast. |
+| `-toastanchor` | Drag-anchor toast position; right-click to save. |
+
+### Visual
+
+| Command and usage | Description |
+| --- | --- |
+| `-aggrotint off\|gray\|red` | Tint mobs that have aggro on you. |
+| `-ambience on\|off` | Localized atmosphere, particles, wildlife, footprints, breath, mist, clouds, and lights without a full-screen tint. |
+| `-ambientlights on\|off` | Toggle client-added warm and colored ambient glows only. |
+| `-ambientweather on\|off` | Random client-side weather every 8-25 min when the server sends none. |
+| `-arrowglow on\|off` | Glow around arrows / projectiles. |
+| `-bodyhue on\|off` | Recolor mob bodies by class. |
+| `-bodyscale on\|off\|status\|<body-hex> <scale>\|del <body-hex>` | Toggle HP/type-based mob scaling or manage a body-specific scale override. |
+| `-classiceffects on\|off\|status` | Hide TazUO combat enhancements while retaining original UO effects. |
+| `-containerbadge on\|off` | Badge on container icons. |
+| `-cursordist on\|off` | Show distance under cursor. |
+| `-cursorhint on\|off` | Cursor hint text. |
+| `-daycycle on\|off [30-3600 seconds]` | Continuously preview day, dusk, night, dawn, ambience, and shadows. |
+| `-dmgtype on\|off` | Color damage by type. |
+| `-durfloater on\|off` | Durability floater. |
+| `-environment` | Open clickable weather, season, ambience, light and scenery controls. |
+| `-envshowcase on\|off` | Cycle shuffled 10-second season/weather scenes, each with a full day/night rotation. |
+| `-envshowcasebeautiful on\|off` | Rotate through curated cinematic season, weather, light, ambience, and shadow scenes. |
+| `-fx on\|off` | Toggle particle FX. |
+| `-ghostfade on\|off` | Fade ghost players to translucent. |
+| `-guildhue <hue>` | Custom hue for guild members. |
+| `-gumpthemes` | Open the visual selector for all shared custom gump themes. |
+| `-hostilebox on\|off` | Box around hostile mobs. |
+| `-materialdebug on\|off` | Color-code enhanced terrain classification through the exact material mask. |
+| `-materialintensity [all\|sand\|grass\|mine\|dungeon\|dirt\|snow 0-200]\|reset` | Query, reset, or set one/all enhanced terrain material strengths. |
+| `-mobblood on\|off` | Blood splatter on mob hit. |
+| `-mobhp <range; 0=off>` | Show mob HP bars within a tile range; 0 disables them. |
+| `-netherblaststyle off\|1\|2\|3\|4\|5\|6\|status` | Select the original Nether Blast art or one of six enhanced vortex styles. |
+| `-notdot on\|off` | Notoriety dot over mobs. |
+| `-overheadsize small\|normal\|large\|extralarge\|status` | Set the shared size of confirmed spell and ability overhead effects. |
+| `-paragonglow on\|off` | Hue paragon mobs red. |
+| `-radius <distance> [hue]` | Show a player-centered radius with optional hue. |
+| `-rain on\|off` | Rain overlay. |
+| `-range <0..60>` | Show a range marker; 0 disables it. |
+| `-sceneryquality low\|medium\|high` | Set scenery interaction and atmospheric particle density. |
+| `-seasontest spring\|summer\|fall\|winter\|desolation\|auto` | Preview seasonal terrain and foliage locally. |
+| `-shadowtest day\|dusk\|moon\|night\|auto\|<0..30>` | Preview environmental shadow/day-night states locally. |
+| `-speechfade on\|off` | Fade overhead speech faster. |
+| `-spelleffects` | Open per-effect spell/ability toggles and local previews. |
+| `-targethighlight on\|off` | Highlight current target. |
+| `-tgtcross on\|off` | Crosshair on target cursor. |
+| `-tilegrid <range; 0=off>` | Show a tile grid within a range; 0 disables it. |
+| `-visualsilence on\|off\|status` | Hide original and custom spell/combat effect graphics without muting audio. |
+| `-wateratmosphere on\|off` | Toggle water-only cloud reflections, fog, glints, and weather whitecaps. |
+| `-waterenhancement on\|off` | Toggle enhanced water material without changing ambience. |
+| `-waterintensity [0-200\|reset]` | Query, reset, or set enhanced water material strength. |
+| `-waterstyle natural\|waves\|choppy\|swell\|storm\|moonlit` | Select or cycle the enhanced water material. |
+| `-weather rain\|snow\|heavysnow\|blizzard\|storm\|tempest\|brewing\|hail\|sleet\|fog\|off [count]` | Force local weather (client-side preview). |
+| `-weathermotion on\|off` | Toggle full weather camera motion or reduced motion. |
+| `-wind on\|off` | Wind particles. |
+
+### Movement
+
+| Command and usage | Description |
+| --- | --- |
+| `-automount on\|off` | Auto-remount after stun. |
+| `-dismounttilt on\|off` | Tilt-pulse on dismount. |
+| `-follow <name>` | Follow a target. |
+| `-jump <x> <y>` | Jump to coordinates (gm). |
+| `-mark` | Mark a rune. |
+| `-mount` | Mount nearest pet/mount. |
+| `-pathcolor <hue>` | Set path preview hue. |
+| `-pathpreview on\|off` | Preview pathfinder route. |
+| `-recall <rune>` | Recall to a marked rune. |
+| `-trail on\|off` | Show recent move trail. |
+| `-walkto <x> <y>` | Pathfind to a tile. |
+
+### Map/Markers
+
+| Command and usage | Description |
+| --- | --- |
+| `-addmarker <name>` | Add a world map marker at cursor. |
+| `-deathmarker on\|off` | Drop a death marker on the map. |
+| `-marks` | List/manage world map markers. |
+| `-marktile` | Highlight a tile in-world. |
+| `-pastemarker` | Paste marker from clipboard coords. |
+| `-pin` | Pin current location. |
+| `-pins` | Show all pins. |
+| `-waypoint` | Set a waypoint to walk to. |
+
+### Skills/Stats
+
+| Command and usage | Description |
+| --- | --- |
+| `-skill <skill>` | Use a skill by name. |
+| `-skillcap` | Show skill cap progress. |
+| `-skillgains` | Open skill gain tracker. |
+| `-statalert on\|off` | Alert on stat thresholds. |
+
+### Alerts
+
+| Command and usage | Description |
+| --- | --- |
+| `-alertsound <sfx#>` | Sound played on alerts. |
+| `-buffexpire on\|off` | Toast on buff expiring. |
+| `-hiddenwatch on\|off` | Alert when hidden status changes. |
+| `-hungeralert on\|off` | Alert on hunger threshold. |
+| `-idlewarn <seconds; 0=off>` | Warn after the player remains idle. |
+| `-loiterwarn off\|<range> <seconds>` | Warn when a hostile remains nearby. |
+| `-manaalert <percent; 0=off>` | Alert below a mana percentage; 0 disables it. |
+| `-partyalert on\|off` | Alert on party member low HP. |
+| `-pingwarn <milliseconds; 0=off>` | Warn above a ping threshold; 0 disables it. |
+| `-poisonalert on\|off` | Alert when poisoned. |
+| `-rangewarn on\|off\|<distance>` | Warn when the target exceeds a tile distance. |
+| `-reagentwatch on\|off` | Low reagent toast. |
+| `-stamalert <percent; 0=off>` | Alert below a stamina percentage; 0 disables it. |
+| `-weightalert <percent; 0=off>` | Alert at a weight percentage; 0 disables it. |
+
+### Debug/Tools
+
+| Command and usage | Description |
+| --- | --- |
+| `-animbrowser` | Open animation browser. |
+| `-artbrowser` | Open art browser. |
+| `-combatlog` | Open combat log. |
+| `-commands` | Open the searchable command palette with purpose tooltips and persistent quick-command pins. |
+| `-deathlog` | Open death log. |
+| `-deathrecap` | Show last-death damage recap. |
+| `-diagnostics [reenable <name>]` | Show feature failures or re-enable a failed feature. |
+| `-eventlog` | Open event log. |
+| `-findground <gfx>` | Find ground item by graphic. |
+| `-help [filter]` | List commands in chat. |
+| `-history` | Show command history. |
+| `-spawntimer on\|off` | Track mob spawn timers. |
+| `-updatedebug on\|off` | Toggle update-checker debug log. |
+| `-version` | Print client version. |
+
+### Misc
+
+| Command and usage | Description |
+| --- | --- |
+| `-afk on\|off` | Toggle AFK state. |
+| `-alias <name> <cmd>` | Define a command alias. |
+| `-automation on\|off` | Enable or pause all automatic gameplay actions. |
+| `-autopack on\|off` | Auto-organize backpack. |
+| `-autopaper on\|off` | Auto-open paperdoll on login. |
+| `-autorearm on\|off` | Auto-rearm after disarm. |
+| `-autorespawn on\|off` | Auto-resurrect at nearest healer. |
+| `-autostealth on\|off` | Auto-use stealth when hidden. |
+| `-autostop` | Stop auto-actions. |
+| `-autothanks on\|off` | Auto-thank on heals received. |
+| `-buyvendor` | Auto-buy from vendor shopping list. |
+| `-count <gfx>` | Count items in pack. |
+| `-countall` | Count all items in pack. |
+| `-countdown <sec> [name]` | Start countdown timer. |
+| `-countdowns` | List active countdowns. |
+| `-focusmute on\|off` | Mute when window unfocused. |
+| `-friend <name>` | Add a friend. |
+| `-genspelldef` | Generate spell definitions file. |
+| `-itemdropsound on\|off` | Play sound on item drop. |
+| `-itemtoclip` | Copy item info to clipboard. |
+| `-keyword <word>` | Watch journal for keyword. |
+| `-lastmsg` | Replay last journal message. |
+| `-loadout` | Save/load equipment loadouts. |
+| `-mute <name>` | Mute a player. |
+| `-nativechat on\|off` | Replace recognized server global-chat gumps. |
+| `-note <text>` | Add a personal note. |
+| `-notorietywatch on\|off` | Watch notoriety changes. |
+| `-offscreenarrow on\|off` | Arrow indicator for off-screen mobs. |
+| `-onlineplayers` | List online players (shard). |
+| `-organize [index\|name]` | Run all organizers, or one organizer by index or name. |
+| `-organizer [index\|name]` | Run all organizers, or one organizer by index or name. |
+| `-organizerlist` | List the configured Organizer Agent entries. |
+| `-partycycle` | Cycle to the next party member. |
+| `-paste` | Paste clipboard to chat. |
+| `-pintooltip` | Pin a tooltip on screen. |
+| `-profilecopy <char>` | Copy settings from another character. |
+| `-profileio` | Export/import profile. |
+| `-rec [lasttarget]` | Recast last spell. |
+| `-repairauto on\|off` | Enable recognized repair-bench auto-selection. |
+| `-ruler` | Measure distance between tiles. |
+| `-sellvendor` | Auto-sell vendor list. |
+| `-setinscreen` | Recenter off-screen gumps. |
+| `-snippet <name>` | Insert a saved chat snippet. |
+| `-tilelift` | Lift one tile above for view. |
+| `-use <alias>` | Use/double-click item by alias. |
+| `-vendorclose` | Close vendor gump. |
+| `-wparrow on\|off` | Waypoint arrow toggle. |
+
+_This page follows the command registrations and descriptions included in TazUO MW Edition 0.21._
