@@ -1,8 +1,8 @@
 # Client Commands
 
-TazUO MW Edition provides 225 built-in chat commands. Enter a command in the in-game chat box with a leading `-`.
+TazUO MW Edition 0.3 provides 228 built-in chat commands. Enter a command in the in-game chat box with a leading `-`.
 
-Examples: `-commands`, `-help bandage`, `-autobandage on`, `-effects off`.
+Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 
 - Use `-commands` to open the searchable command palette.
 - Use `-help` to list commands in chat, or `-help <text>` to filter them.
@@ -114,6 +114,7 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-effects off`.
 | `-perfhud on\|off` | Performance HUD (FPS/ping/GC). |
 | `-pinghud on\|off` | Ping display HUD. |
 | `-playerinfo` | Open player info floater. |
+| `-speechhistory` | Open nearby speech history with search and filters; player and pet speech can be excluded. |
 | `-spellbook` | Open spellbook. |
 | `-summary` | Show session summary. |
 | `-timerhud on\|off` | Generic countdown HUD. |
@@ -188,6 +189,7 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-effects off`.
 | `-pathpreview on\|off` | Preview pathfinder route. |
 | `-recall <rune>` | Recall to a marked rune. |
 | `-trail on\|off` | Show recent move trail. |
+| `-trailfx` | Open surface-track, particle, and fantasy movement-trail controls. |
 | `-walkto <x> <y>` | Pathfind to a tile. |
 
 ### Map/Markers
@@ -246,6 +248,7 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-effects off`.
 | `-findground <gfx>` | Find ground item by graphic. |
 | `-help [filter]` | List commands in chat. |
 | `-history` | Show command history. |
+| `-profilerecovery` | Restore a recent profile and gump-layout snapshot after restart. |
 | `-spawntimer on\|off` | Track mob spawn timers. |
 | `-updatedebug on\|off` | Toggle update-checker debug log. |
 | `-version` | Print client version. |
@@ -302,4 +305,4 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-effects off`.
 | `-vendorclose` | Close vendor gump. |
 | `-wparrow on\|off` | Waypoint arrow toggle. |
 
-_This page follows the command registrations and descriptions included in TazUO MW Edition 0.21._
+_This page follows the active command registrations and descriptions included in TazUO MW Edition 0.3._
