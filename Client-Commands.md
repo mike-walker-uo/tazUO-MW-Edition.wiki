@@ -1,6 +1,6 @@
 # Client Commands
 
-TazUO MW Edition 0.3 provides 228 built-in chat commands. Enter a command in the in-game chat box with a leading `-`.
+TazUO MW Edition 0.4 provides 228 built-in chat commands. Enter a command in the in-game chat box with a leading `-`.
 
 Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 
@@ -305,4 +305,4 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 | `-vendorclose` | Close vendor gump. |
 | `-wparrow on\|off` | Waypoint arrow toggle. |
 
-_This page follows the active command registrations and descriptions included in TazUO MW Edition 0.3._
+_This page follows the active command registrations and descriptions included in TazUO MW Edition 0.4._
