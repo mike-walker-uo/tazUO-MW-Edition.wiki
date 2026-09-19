@@ -1,6 +1,6 @@
 # Client Commands
 
-TazUO MW Edition 0.5 provides 246 built-in chat commands. Enter a command in the in-game chat box with a leading `-`.
+TazUO MW Edition 0.5.1 provides 247 built-in chat commands. Enter a command in the in-game chat box with a leading `-`.
 
 Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 
@@ -104,13 +104,14 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 | `-friendsfloater` | Open friends list floater. |
 | `-globalchat` | Open global chat. |
 | `-guildchat` | Open guild chat. |
-| `-gumpopacity <custom\|durability\|container\|corpse\|gridborder\|journal\|buff\|slayer\|hovermin> <percent> \| <altscroll\|hoverboost> [on\|off\|toggle]` | Set a Gump opacity option; pin separate area/percentage commands. Custom: 20-100; durability/buff: 10-100; others: 0-100. |
+| `-gumpopacity <all\|custom\|durability\|container\|corpse\|gridborder\|journal\|buff\|slayer\|hovermin> <percent> \| <altscroll\|hoverboost> [on\|off\|toggle]` | Set a gump opacity option; pin separate area/percentage commands. Custom: 20-100; others: 0-100. `all` keeps grid borders and hover separate and clamps utility/chat to 20%. |
+| `-gumpopacityall <0-100>` | Set supported gump opacity values together. Utility/chat stops at 20%; grid item borders and hover settings stay unchanged. Also available in the options menu. |
 | `-gumpopacityaltscroll on\|off` | Gump opacity: adjust with Alt + scroll wheel. |
-| `-gumpopacitybuff <10-100>` | Gump opacity: buff bar. |
+| `-gumpopacitybuff <0-100>` | Gump opacity: buff bar. |
 | `-gumpopacitycontainer <0-100>` | Gump opacity: containers. |
 | `-gumpopacitycorpse <0-100>` | Gump opacity: corpse containers. |
 | `-gumpopacitycustom <20-100>` | Gump opacity: themed utility and chat gumps. |
-| `-gumpopacitydurability <10-100>` | Gump opacity: durability display. |
+| `-gumpopacitydurability <0-100>` | Gump opacity: durability display. |
 | `-gumpopacitygridborder <0-100>` | Gump opacity: grid item borders. |
 | `-gumpopacityhoverboost on\|off` | Gump opacity: boost low-opacity gumps on hover. |
 | `-gumpopacityhovermin <0-100>` | Gump opacity: minimum while hovered. |
@@ -217,7 +218,7 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 | `-pin` | Pin current location. |
 | `-pins` | Show all pins. |
 | `-waypoint` | Set a waypoint to walk to. |
-| `-worldexplorer` | Scan rune books and pin quick travel destinations. |
+| `-worldexplorer` | Scan rune books and pin quick travel destinations. Compact view supports 1–4 columns and resizes to fit visible entries. |
 
 ### Skills/Stats
 
