@@ -1,6 +1,6 @@
 # Client Commands
 
-TazUO MW Edition 0.5 provides 241 built-in chat commands. Enter a command in the in-game chat box with a leading `-`.
+TazUO MW Edition 0.5 provides 246 built-in chat commands. Enter a command in the in-game chat box with a leading `-`.
 
 Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 
@@ -96,6 +96,7 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 | `-aggrobars on\|off` | Aggressor healthbars. |
 | `-castbar on\|off` | Spell cast progress bar. |
 | `-cdhud on\|off` | Cooldown HUD toggle. |
+| `-colorpicker` | Open the client hue color picker. |
 | `-compactbars on\|off` | Compact party/pet healthbars. |
 | `-compass on\|off` | Toggle compass overlay. |
 | `-damagetracker` | Open damage tracker gump. |
@@ -254,13 +255,17 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 | `-artbrowser` | Open art browser. |
 | `-combatlog` | Open combat log. |
 | `-commands` | Open the searchable command palette with purpose tooltips and persistent quick-command pins. |
+| `-datetime` | Print the current local date and time. |
 | `-deathlog` | Open death log. |
 | `-deathrecap` | Show last-death damage recap. |
+| `-debug` | Toggle the client debug mode. |
 | `-diagnostics [reenable <name>]` | Show feature failures or re-enable a failed feature. |
 | `-eventlog` | Open event log. |
 | `-findground <gfx>` | Find ground item by graphic. |
 | `-help [filter]` | List commands in chat. |
 | `-history` | Show command history. |
+| `-hue` | Target a world object to inspect its hue. |
+| `-info` | Target a world object to inspect its client-side information. |
 | `-profilerecovery` | Restore a recent profile and gump-layout snapshot after restart. |
 | `-spawntimer on\|off` | Track mob spawn timers. |
 | `-updatedebug on\|off` | Toggle update-checker debug log. |

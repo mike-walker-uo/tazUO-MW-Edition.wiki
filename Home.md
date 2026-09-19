@@ -4,7 +4,7 @@ TazUO MW Edition 0.5 is a custom Ultima Online client based on the legacy 4.5.22
 
 - [Download the latest release](https://github.com/mike-walker-uo/tazUO-MW-Edition/releases/latest)
 - [Installation and feature overview](https://github.com/mike-walker-uo/tazUO-MW-Edition/blob/main/README.md)
-- [Client Commands](Client-Commands): all 241 built-in chat commands, with usage and descriptions
+- [Client Commands](Client-Commands): all 246 built-in chat commands, with usage and descriptions
 
 ## New in 0.5
 
