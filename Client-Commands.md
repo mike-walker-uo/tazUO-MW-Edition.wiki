@@ -1,6 +1,6 @@
 # Client Commands
 
-TazUO MW Edition 0.4 provides 228 built-in chat commands. Enter a command in the in-game chat box with a leading `-`.
+TazUO MW Edition 0.5 provides 241 built-in chat commands. Enter a command in the in-game chat box with a leading `-`.
 
 Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 
@@ -71,7 +71,7 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 | `-petguard` | Pet guard command. |
 | `-pethp on\|off` | Show pet HP bars overhead. |
 | `-petkill` | Pet kill command. |
-| `-petloyalty` | Show pet loyalty status. |
+| `-petloyalty on\|off\|status` | Remind when nearby pet loyalty is below 90%. |
 | `-petpanel` | Open the pet status panel. |
 | `-petstay` | Pet stay command. |
 | `-petstop` | Pet stop command. |
@@ -103,7 +103,19 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 | `-friendsfloater` | Open friends list floater. |
 | `-globalchat` | Open global chat. |
 | `-guildchat` | Open guild chat. |
-| `-gumptheme [minimal\|classic\|stone\|wood\|dark\|royal\|forest\|dungeon\|water\|snow\|heartwood\|termur\|kotl\|tazuo\|britannia\|trinsic\|minoc\|blackthorn\|obsidian\|doom\|midnight\|necropolis\|next]` | Theme supported utility, HUD, tracker, grid-container, journal and modern chat gumps. |
+| `-gumpopacity <custom\|durability\|container\|corpse\|gridborder\|journal\|buff\|slayer\|hovermin> <percent> \| <altscroll\|hoverboost> [on\|off\|toggle]` | Set a Gump opacity option; pin separate area/percentage commands. Custom: 20-100; durability/buff: 10-100; others: 0-100. |
+| `-gumpopacityaltscroll on\|off` | Gump opacity: adjust with Alt + scroll wheel. |
+| `-gumpopacitybuff <10-100>` | Gump opacity: buff bar. |
+| `-gumpopacitycontainer <0-100>` | Gump opacity: containers. |
+| `-gumpopacitycorpse <0-100>` | Gump opacity: corpse containers. |
+| `-gumpopacitycustom <20-100>` | Gump opacity: themed utility and chat gumps. |
+| `-gumpopacitydurability <10-100>` | Gump opacity: durability display. |
+| `-gumpopacitygridborder <0-100>` | Gump opacity: grid item borders. |
+| `-gumpopacityhoverboost on\|off` | Gump opacity: boost low-opacity gumps on hover. |
+| `-gumpopacityhovermin <0-100>` | Gump opacity: minimum while hovered. |
+| `-gumpopacityjournal <0-100>` | Gump opacity: journal. |
+| `-gumpopacityslayer <0-100>` | Gump opacity: paperdoll slayer bar. |
+| `-gumptheme [minimal\|classic\|runestone\|oakandiron\|dark\|royal\|forest\|dungeon\|water\|snow\|heartwoodsanctuary\|termur\|kotl\|tazuo\|britannia\|trinsic\|minoc\|blackthorn\|obsidian\|doom\|midnight\|necro\|ornate\|chronicle\|arcane\|relic\|mariner\|uoalive\|uoalive2\|celestial\|exodus\|blood\|hildebrandt\|next]` | Theme supported utility, HUD, tracker, grid-container, journal and modern chat gumps. |
 | `-musicmode original\|new\|mixed\|rescan` | Choose original/new/mixed music, or scan Music/Digital for newly added MP3s. |
 | `-musicplayer` | Open or close the auto-started music/radio player with playlist favorites; login starts in mini layout. |
 | `-openjournal` | Open journal. |
@@ -204,6 +216,7 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 | `-pin` | Pin current location. |
 | `-pins` | Show all pins. |
 | `-waypoint` | Set a waypoint to walk to. |
+| `-worldexplorer` | Scan rune books and pin quick travel destinations. |
 
 ### Skills/Stats
 
@@ -305,4 +318,4 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 | `-vendorclose` | Close vendor gump. |
 | `-wparrow on\|off` | Waypoint arrow toggle. |
 
-_This page follows the active command registrations and descriptions included in TazUO MW Edition 0.4._
+_This page follows the active command registrations and descriptions included in TazUO MW Edition 0.5._
