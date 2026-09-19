@@ -12,5 +12,6 @@ TazUO MW Edition 0.5 is a custom Ultima Online client based on the legacy 4.5.22
 - World Explorer scans backpack runes and rune books, then lets you pin destinations for quick travel. Open it with `-worldexplorer`.
 - Individual opacity controls via `-gumpopacity`, optional Alt + scroll adjustment, and hover boost.
 - Optional boss health bar, additional Razor Enhanced hotkey formats, and Windows system DPI scaling by default.
+- Theme-aware toast alerts appear at the top center. Use `-toastanchor` to move or resize them; low tithing points now also trigger a toast for Chivalry users.
 
 Use `-commands` in game for the searchable command palette.

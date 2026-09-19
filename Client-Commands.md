@@ -132,7 +132,7 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 | `-summary` | Show session summary. |
 | `-timerhud on\|off` | Generic countdown HUD. |
 | `-toast <text>` | Show a test toast. |
-| `-toastanchor` | Drag-anchor toast position; right-click to save. |
+| `-toastanchor` | Move or resize the top-center, theme-aware toast stack; right-click to save. |
 
 ### Visual
 
