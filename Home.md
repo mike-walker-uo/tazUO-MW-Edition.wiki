@@ -8,7 +8,7 @@ TazUO MW Edition 0.5 is a custom Ultima Online client based on the legacy 4.5.22
 
 ## New in 0.5
 
-- Expanded gump themes, including UOAlive, UOAlive2, Ornate, Chronicle, Arcane, Relic, Mariner, Runestone, Oak & Iron, Exodus, Blood Oath, Celestial, Heartwood Sanctuary, and Hildebrandt. Open `-gumpthemes` to browse them.
+- Expanded gump themes, including Gilded Grove, Aetherglass, Ornate, Chronicle, Arcane, Relic, Mariner, Runestone, Oak & Iron, Exodus, Blood Oath, Celestial, Heartwood Sanctuary, and Hildebrandt. Open `-gumpthemes` to browse them.
 - World Explorer scans backpack runes and rune books, then lets you pin destinations for quick travel. Open it with `-worldexplorer`.
 - Individual opacity controls via `-gumpopacity`, optional Alt + scroll adjustment, and hover boost.
 - Optional boss health bar, additional Razor Enhanced hotkey formats, and Windows system DPI scaling by default.

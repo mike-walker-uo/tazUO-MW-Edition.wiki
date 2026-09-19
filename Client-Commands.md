@@ -116,7 +116,7 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 | `-gumpopacityhovermin <0-100>` | Gump opacity: minimum while hovered. |
 | `-gumpopacityjournal <0-100>` | Gump opacity: journal. |
 | `-gumpopacityslayer <0-100>` | Gump opacity: paperdoll slayer bar. |
-| `-gumptheme [minimal\|classic\|runestone\|oakandiron\|dark\|royal\|forest\|dungeon\|water\|snow\|heartwoodsanctuary\|termur\|kotl\|tazuo\|britannia\|trinsic\|minoc\|blackthorn\|obsidian\|doom\|midnight\|necro\|ornate\|chronicle\|arcane\|relic\|mariner\|uoalive\|uoalive2\|celestial\|exodus\|blood\|hildebrandt\|next]` | Theme supported utility, HUD, tracker, grid-container, journal and modern chat gumps. |
+| `-gumptheme [minimal\|classic\|runestone\|oakandiron\|dark\|royal\|forest\|dungeon\|water\|snow\|heartwoodsanctuary\|termur\|kotl\|tazuo\|britannia\|trinsic\|minoc\|blackthorn\|obsidian\|doom\|midnight\|necro\|ornate\|chronicle\|arcane\|relic\|mariner\|gildedgrove\|aetherglass\|celestial\|exodus\|blood\|hildebrandt\|next]` | Theme supported utility, HUD, tracker, grid-container, journal and modern chat gumps. |
 | `-musicmode original\|new\|mixed\|rescan` | Choose original/new/mixed music, or scan Music/Digital for newly added MP3s. |
 | `-musicplayer` | Open or close the auto-started music/radio player with playlist favorites; login starts in mini layout. |
 | `-openjournal` | Open journal. |
