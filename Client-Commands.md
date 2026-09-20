@@ -1,6 +1,6 @@
 # Client Commands
 
-TazUO MW Edition 0.5.1 provides 247 built-in chat commands. Enter a command in the in-game chat box with a leading `-`.
+TazUO MW Edition 0.5.2 provides 248 built-in chat commands. Enter a command in the in-game chat box with a leading `-`.
 
 Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 
@@ -69,6 +69,7 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 | `-petcome` | Pet come command. |
 | `-petfollow` | Pet follow command. |
 | `-petguard` | Pet guard command. |
+| `-petguardtint on\|off` | Tint pets gray when they are not guarding you. |
 | `-pethp on\|off` | Show pet HP bars overhead. |
 | `-petkill` | Pet kill command. |
 | `-petloyalty on\|off\|status` | Remind when nearby pet loyalty is below 90%. |
@@ -102,8 +103,8 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 | `-damagetracker` | Open damage tracker gump. |
 | `-dressagent <dress\|undress> \"<config name>\"` | Dress or undress using a named Dress Agent configuration. |
 | `-friendsfloater` | Open friends list floater. |
-| `-globalchat` | Open global chat. |
-| `-guildchat` | Open guild chat. |
+| `-globalchat` | Toggle Global Chat; closing disables automatic opening until reopened. |
+| `-guildchat` | Toggle Guild and Alliance Chat; closing disables automatic opening until reopened. |
 | `-gumpopacity <all\|custom\|durability\|container\|corpse\|gridborder\|journal\|buff\|slayer\|hovermin> <percent> \| <altscroll\|hoverboost> [on\|off\|toggle]` | Set a gump opacity option; pin separate area/percentage commands. Custom: 20-100; others: 0-100. `all` keeps grid borders and hover separate and clamps utility/chat to 20%. |
 | `-gumpopacityall <0-100>` | Set supported gump opacity values together. Utility/chat stops at 20%; grid item borders and hover settings stay unchanged. Also available in the options menu. |
 | `-gumpopacityaltscroll on\|off` | Gump opacity: adjust with Alt + scroll wheel. |
@@ -128,7 +129,7 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 | `-perfhud on\|off` | Performance HUD (FPS/ping/GC). |
 | `-pinghud on\|off` | Ping display HUD. |
 | `-playerinfo` | Open player info floater. |
-| `-speechhistory` | Open nearby speech history with search and filters; player and pet speech can be excluded. |
+| `-speechhistory` | Toggle Nearby Speech history with search and filters; closing disables automatic opening until reopened. |
 | `-spellbook` | Open spellbook. |
 | `-summary` | Show session summary. |
 | `-timerhud on\|off` | Generic countdown HUD. |
@@ -324,4 +325,4 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 | `-vendorclose` | Close vendor gump. |
 | `-wparrow on\|off` | Waypoint arrow toggle. |
 
-_This page follows the active command registrations and descriptions included in TazUO MW Edition 0.5._
+_This page follows the active command registrations and descriptions included in TazUO MW Edition 0.5.2._
