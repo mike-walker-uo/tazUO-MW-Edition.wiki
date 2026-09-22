@@ -1,6 +1,6 @@
 # Client Commands
 
-TazUO MW Edition 0.5.2 provides 248 built-in chat commands. Enter a command in the in-game chat box with a leading `-`.
+TazUO MW Edition 0.6 Beta provides 256 built-in chat commands. Enter a command in the in-game chat box with a leading `-`.
 
 Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 
@@ -88,6 +88,8 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 | `-hidetrash on\|off` | Hide items matching trash filter. |
 | `-loothistory` | Show recent loot history. |
 | `-quickloot` | Open nearest corpse + Take All. |
+| `-readycheck` | Check configured supplies, equipped-layer baseline, durability, weight, and backpack capacity. |
+| `-restock [run]` | Open the Restock Agent, or use `run` to fill configured destination containers from ordered source containers immediately. |
 | `-trash` | Open/configure trash bag. |
 
 ### UI
@@ -105,22 +107,26 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 | `-friendsfloater` | Open friends list floater. |
 | `-globalchat` | Toggle Global Chat; closing disables automatic opening until reopened. |
 | `-guildchat` | Toggle Guild and Alliance Chat; closing disables automatic opening until reopened. |
-| `-gumpopacity <all\|custom\|durability\|container\|corpse\|gridborder\|journal\|buff\|slayer\|hovermin> <percent> \| <altscroll\|hoverboost> [on\|off\|toggle]` | Set a gump opacity option; pin separate area/percentage commands. Custom: 20-100; others: 0-100. `all` keeps grid borders and hover separate and clamps utility/chat to 20%. |
-| `-gumpopacityall <0-100>` | Set supported gump opacity values together. Utility/chat stops at 20%; grid item borders and hover settings stay unchanged. Also available in the options menu. |
+| `-gumpopacity <all\|custom\|paperdoll\|durability\|container\|corpse\|gridborder\|journal\|buff\|slayer\|hovermin> <percent> \| <altscroll\|hoverboost> [on\|off\|toggle]` | Set a gump opacity option; pin separate area/percentage commands. Custom: 20-100; others: 0-100. `all` keeps grid borders and hover separate and clamps custom gumps to 20%. |
+| `-gumpopacityall <0-100>` | Set supported gump opacity values together. Custom gumps stop at 20%; grid item borders and hover settings stay unchanged. Also available in the options menu. |
 | `-gumpopacityaltscroll on\|off` | Gump opacity: adjust with Alt + scroll wheel. |
 | `-gumpopacitybuff <0-100>` | Gump opacity: buff bar. |
 | `-gumpopacitycontainer <0-100>` | Gump opacity: containers. |
 | `-gumpopacitycorpse <0-100>` | Gump opacity: corpse containers. |
-| `-gumpopacitycustom <20-100>` | Gump opacity: themed utility and chat gumps. |
+| `-gumpopacitycustom <20-100>` | Gump opacity: themed windows, main menu, and world-map border. |
 | `-gumpopacitydurability <0-100>` | Gump opacity: durability display. |
 | `-gumpopacitygridborder <0-100>` | Gump opacity: grid item borders. |
 | `-gumpopacityhoverboost on\|off` | Gump opacity: boost low-opacity gumps on hover. |
 | `-gumpopacityhovermin <0-100>` | Gump opacity: minimum while hovered. |
 | `-gumpopacityjournal <0-100>` | Gump opacity: journal. |
+| `-gumpopacitypaperdoll <0-100>` | Gump opacity: paperdoll background. |
 | `-gumpopacityslayer <0-100>` | Gump opacity: paperdoll slayer bar. |
 | `-gumptheme [minimal\|classic\|runestone\|oakandiron\|dark\|royal\|forest\|dungeon\|water\|snow\|heartwoodsanctuary\|termur\|kotl\|tazuo\|britannia\|trinsic\|minoc\|blackthorn\|obsidian\|doom\|midnight\|necro\|ornate\|chronicle\|arcane\|relic\|mariner\|gildedgrove\|aetherglass\|celestial\|exodus\|blood\|hildebrandt\|next]` | Theme supported utility, HUD, tracker, grid-container, journal and modern chat gumps. |
 | `-musicmode original\|new\|mixed\|rescan` | Choose original/new/mixed music, or scan Music/Digital for newly added MP3s. |
 | `-musicplayer` | Open or close the auto-started music/radio player with playlist favorites; login starts in mini layout. |
+| `-equipmentguru` | Analyze real and effective skills plus equipped totals, then recommend target-driven loadouts from the Item Finder catalog. |
+| `-itemfinder [query]` | Open Universal Item Finder or run a query against its persistent catalog. Supports text, numeric properties, NOT, and count groups such as `2of(hci>=10,di>=20,ssi>=10)`. |
+| `-nearbychat [clear]` | Toggle Nearby Chat with search and filters, or clear its history. Closing disables automatic opening until reopened. |
 | `-openjournal` | Open journal. |
 | `-options` | Open modern options gump. |
 | `-optlink <name>` | Jump to a specific options page. |
@@ -129,7 +135,7 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 | `-perfhud on\|off` | Performance HUD (FPS/ping/GC). |
 | `-pinghud on\|off` | Ping display HUD. |
 | `-playerinfo` | Open player info floater. |
-| `-speechhistory` | Toggle Nearby Speech history with search and filters; closing disables automatic opening until reopened. |
+| `-speechhistory` | Alias for `-nearbychat`. |
 | `-spellbook` | Open spellbook. |
 | `-summary` | Show session summary. |
 | `-timerhud on\|off` | Generic countdown HUD. |
@@ -219,7 +225,7 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 | `-pin` | Pin current location. |
 | `-pins` | Show all pins. |
 | `-waypoint` | Set a waypoint to walk to. |
-| `-worldexplorer` | Scan rune books and pin quick travel destinations. Compact view supports 1–4 columns and resizes to fit visible entries. |
+| `-worldexplorer` | Scan rune books and pin quick travel destinations. Compact view supports 1–4 columns, resizes to visible entries, and restores after restart when left open. |
 
 ### Skills/Stats
 
@@ -234,6 +240,7 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 
 | Command and usage | Description |
 | --- | --- |
+| `-alertcenter` | Open Alert Center history, active alerts, category/severity filters, snooze, mute, and source controls. `-alerts` is an alias. |
 | `-alertsound <sfx#>` | Sound played on alerts. |
 | `-buffexpire on\|off` | Toast on buff expiring. |
 | `-hiddenwatch on\|off` | Alert when hidden status changes. |
@@ -325,4 +332,4 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 | `-vendorclose` | Close vendor gump. |
 | `-wparrow on\|off` | Waypoint arrow toggle. |
 
-_This page follows the active command registrations and descriptions included in TazUO MW Edition 0.5.2._
+_This page follows the active command registrations and descriptions included in TazUO MW Edition 0.6 Beta._
