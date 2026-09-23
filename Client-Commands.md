@@ -89,7 +89,7 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 | `-loothistory` | Show recent loot history. |
 | `-quickloot` | Open nearest corpse + Take All. |
 | `-readycheck` | Check configured supplies, equipped-layer baseline, durability, weight, and backpack capacity. |
-| `-restock [run]` | Open the Restock Agent, or use `run` to fill configured destination containers from ordered source containers immediately. |
+| `-restock [run]` | Open the Restock Agent and refresh stock counts from selected source containers, or use `run` to fill configured destination containers from ordered sources immediately. |
 | `-trash` | Open/configure trash bag. |
 
 ### UI
@@ -124,13 +124,13 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 | `-gumptheme [minimal\|classic\|runestone\|oakandiron\|dark\|royal\|forest\|dungeon\|water\|snow\|heartwoodsanctuary\|termur\|kotl\|tazuo\|britannia\|trinsic\|minoc\|blackthorn\|obsidian\|doom\|midnight\|necro\|ornate\|chronicle\|arcane\|relic\|mariner\|gildedgrove\|aetherglass\|celestial\|exodus\|blood\|hildebrandt\|next]` | Theme supported utility, HUD, tracker, grid-container, journal and modern chat gumps. |
 | `-musicmode original\|new\|mixed\|rescan` | Choose original/new/mixed music, or scan Music/Digital for newly added MP3s. |
 | `-musicplayer` | Open or close the auto-started music/radio player with playlist favorites; login starts in mini layout. |
-| `-equipmentguru` | Analyze real and effective skills plus equipped totals, then recommend target-driven loadouts from the Item Finder catalog. |
-| `-itemfinder [query]` | Open Universal Item Finder or run a query against its persistent catalog. Supports text, numeric properties, NOT, and count groups such as `2of(hci>=10,di>=20,ssi>=10)`. |
+| `-equipmentguru` | Analyze real and effective skills plus equipped totals, then compare target-driven loadouts from the Item Finder catalog. Set minimum or keep-current targets, individual resist and regeneration goals, and compare each result with current equipment. |
+| `-itemfinder [query]` | Open Universal Item Finder or run a query against its persistent catalog. Supports text, numeric properties, NOT, and count groups such as `2of(hci>=10,di>=20,ssi>=10)`; property tooltips use the configured color coding. |
 | `-nearbychat [clear]` | Toggle Nearby Chat with search and filters, or clear its history. Closing disables automatic opening until reopened. |
 | `-openjournal` | Open journal. |
 | `-options` | Open modern options gump. |
 | `-optlink <name>` | Jump to a specific options page. |
-| `-paperdoll` | Open paperdoll. |
+| `-paperdoll` | Open paperdoll. Its TOOLS button opens a movable feature panel and remembers the panel position. |
 | `-partyhud on\|off` | Show or hide the compact party HUD. |
 | `-perfhud on\|off` | Performance HUD (FPS/ping/GC). |
 | `-pinghud on\|off` | Ping display HUD. |
