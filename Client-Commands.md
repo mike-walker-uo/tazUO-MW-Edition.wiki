@@ -148,6 +148,12 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 | --- | --- |
 | `-chess [path <stockfish.exe>]` | Open chess for local two-player play or a computer opponent. A separate Stockfish executable is required for move validation in both modes. Place it beside the client or set its path with `-chess path <stockfish.exe>`. |
 
+#### Setting up Stockfish
+
+1. Download and extract the Windows x86-64 build from the [official Stockfish download page](https://stockfishchess.org/download/). Stockfish is not bundled with tazUO.
+2. Put the executable beside `ClassicUO.exe` and name it `stockfish.exe`. Alternatively, enter `-chess path "C:\Games\Stockfish\stockfish.exe"` with its actual full path; repeat this after restarting the client.
+3. Enter `-chess` and choose **Play Stockfish** or **Two players**. Both modes use Stockfish to validate moves. Two-player play is local to one client, not networked.
+
 ### Visual
 
 | Command and usage | Description |
