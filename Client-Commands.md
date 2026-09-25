@@ -1,6 +1,6 @@
 # Client Commands
 
-TazUO MW Edition 0.6 Beta provides 256 built-in chat commands. Enter a command in the in-game chat box with a leading `-`.
+TazUO MW Edition 0.6 provides 256 built-in chat commands. Enter a command in the in-game chat box with a leading `-`.
 
 Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 
@@ -88,7 +88,7 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 | `-hidetrash on\|off` | Hide items matching trash filter. |
 | `-loothistory` | Show recent loot history. |
 | `-quickloot` | Open nearest corpse + Take All. |
-| `-readycheck` | Check configured supplies, equipped-layer baseline, durability, weight, and backpack capacity. |
+| `-readycheck` | Check configured supplies, equipped-layer baseline, insurance for unblessed/uncursed equipment, durability, weight, and backpack capacity. |
 | `-restock [run]` | Open the Restock Agent and refresh stock counts from selected source containers, or use `run` to fill configured destination containers from ordered sources immediately. |
 | `-trash` | Open/configure trash bag. |
 
@@ -121,11 +121,11 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 | `-gumpopacityjournal <0-100>` | Gump opacity: journal. |
 | `-gumpopacitypaperdoll <0-100>` | Gump opacity: paperdoll background. |
 | `-gumpopacityslayer <0-100>` | Gump opacity: paperdoll slayer bar. |
-| `-gumptheme [minimal\|classic\|runestone\|oakandiron\|dark\|royal\|forest\|dungeon\|water\|snow\|heartwoodsanctuary\|termur\|kotl\|tazuo\|britannia\|trinsic\|minoc\|blackthorn\|obsidian\|doom\|midnight\|necro\|ornate\|chronicle\|arcane\|relic\|mariner\|gildedgrove\|aetherglass\|celestial\|exodus\|blood\|hildebrandt\|next]` | Theme supported utility, HUD, tracker, grid-container, journal and modern chat gumps. |
+| `-gumptheme [minimal\|classic\|runestone\|oakandiron\|dark\|royal\|forest\|dungeon\|water\|snow\|heartwoodsanctuary\|termur\|kotl\|tazuo\|britannia\|trinsic\|minoc\|blackthorn\|obsidian\|doom\|midnight\|necro\|ornate\|chronicle\|arcane\|relic\|mariner\|gildedgrove\|aetherglass\|celestial\|exodus\|blood\|hildebrandt\|hdstone\|hdwood\|hdmetal\|hdmarble\|hdglass\|hdstainedglass\|next]` | Theme supported utility, HUD, tracker, grid-container, journal and modern chat gumps. |
 | `-musicmode original\|new\|mixed\|rescan` | Choose original/new/mixed music, or scan Music/Digital for newly added MP3s. |
 | `-musicplayer` | Open or close the auto-started music/radio player with playlist favorites; login starts in mini layout. |
 | `-equipmentguru` | Analyze real and effective skills plus equipped totals, then compare target-driven loadouts from the Item Finder catalog. Set minimum or keep-current targets and individual resist or regeneration goals. Results refresh when **Analyze gear** is clicked. |
-| `-itemfinder [query]` | Open Universal Item Finder or run a query against its persistent catalog. Area scans include reachable nearby containers and their inner containers; scanned items stay in the catalog. Supports text, numeric properties, NOT, and count groups such as `2of(hci>=10,di>=20,ssi>=10)`. |
+| `-itemfinder [query]` | Open Universal Item Finder or run a query against its persistent catalog. Area scans include reachable nearby containers and their inner containers, but do not open books as containers; books remain searchable items. Supports text, numeric properties, NOT, and count groups such as `2of(hci>=10,di>=20,ssi>=10)`. |
 | `-nearbychat [clear]` | Toggle Nearby Chat with search and filters, or clear its history. Closing disables automatic opening until reopened. |
 | `-openjournal` | Open journal. |
 | `-options` | Open modern options gump. |
@@ -141,6 +141,12 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 | `-timerhud on\|off` | Generic countdown HUD. |
 | `-toast <text>` | Show a test toast. |
 | `-toastanchor` | Move or resize the top-center, theme-aware toast stack; right-click to save. |
+
+### Games
+
+| Command and usage | Description |
+| --- | --- |
+| `-chess [path <stockfish.exe>]` | Open chess for local two-player play or a computer opponent. A separate Stockfish executable is required for move validation in both modes. Place it beside the client or set its path with `-chess path <stockfish.exe>`. |
 
 ### Visual
 
