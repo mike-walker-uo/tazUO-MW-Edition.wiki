@@ -1,6 +1,6 @@
 # Client Commands
 
-TazUO MW Edition 0.6 provides 256 built-in chat commands. Enter a command in the in-game chat box with a leading `-`.
+TazUO MW Edition 0.6.1 provides 256 built-in chat commands. Enter a command in the in-game chat box with a leading `-`.
 
 Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 
@@ -105,7 +105,7 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 | `-damagetracker` | Open damage tracker gump. |
 | `-dressagent <dress\|undress> \"<config name>\"` | Dress or undress using a named Dress Agent configuration. |
 | `-friendsfloater` | Open friends list floater. |
-| `-globalchat` | Toggle Global Chat; closing disables automatic opening until reopened. |
+| `-globalchat` | Toggle UOAlive channel chat with View/Send selectors for Global, Trade, Events, Help, LFG, Guild and Party. All shows public channels. Channel tags, messages and selectors share channel colors; player names retain individual colors. Closing disables automatic opening until reopened. |
 | `-guildchat` | Toggle Guild and Alliance Chat; closing disables automatic opening until reopened. |
 | `-gumpopacity <all\|custom\|paperdoll\|durability\|container\|corpse\|gridborder\|journal\|buff\|slayer\|hovermin> <percent> \| <altscroll\|hoverboost> [on\|off\|toggle]` | Set a gump opacity option; pin separate area/percentage commands. Custom: 20-100; others: 0-100. `all` keeps grid borders and hover separate and clamps custom gumps to 20%. |
 | `-gumpopacityall <0-100>` | Set supported gump opacity values together. Custom gumps stop at 20%; grid item borders and hover settings stay unchanged. Also available in the options menu. |
@@ -237,7 +237,7 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 | `-pin` | Pin current location. |
 | `-pins` | Show all pins. |
 | `-waypoint` | Set a waypoint to walk to. |
-| `-worldexplorer` | Scan rune books and pin quick travel destinations. Compact view supports 1–4 columns, resizes to visible entries, and restores after restart when left open. |
+| `-worldexplorer` | Scan rune books and Runic Atlases and pin quick travel destinations. Compact view supports 1–4 columns, resizes to visible entries, and restores after restart when left open. |
 
 ### Skills/Stats
 
@@ -344,4 +344,22 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 | `-vendorclose` | Close vendor gump. |
 | `-wparrow on\|off` | Waypoint arrow toggle. |
 
-_This page follows the active command registrations and descriptions included in TazUO MW Edition 0.6 Beta._
+## UOAlive chat channels
+
+Open `-globalchat` and choose a **View** filter and a **Send** channel. **All** includes Global, Trade, Events, Help and LFG; Guild and Party use separate views. The client sends the appropriate command when you press Enter:
+
+| Channel | Posting command |
+| --- | --- |
+| Global | `[c <message>` |
+| Trade | `[tc <message>` |
+| Events | `[ec <message>` |
+| Help | `[hc <message>` |
+| LFG | `[lfg <message>` |
+| Guild | `\<message>` |
+| Party | `/<message>` (requires party membership) |
+
+These are channel posting commands, separate from the 256 built-in commands prefixed with `-`.
+
+Backpack and container grid views also offer **Sort by Equipment Layer** in their sort menu. Non-equipment sorts last; locked item slots stay in place. Global Chat, Guild Chat and Nearby Speech windows restore after login when previously left open.
+
+_This page follows the active command registrations and descriptions included in TazUO MW Edition 0.6.1._
