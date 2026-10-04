@@ -1,6 +1,6 @@
 # Client Commands
 
-TazUO MW Edition 0.6.1 provides 256 built-in chat commands. Enter a command in the in-game chat box with a leading `-`.
+TazUO MW Edition 0.6.2 beta provides 258 built-in chat commands. Enter a command in the in-game chat box with a leading `-`.
 
 Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 
@@ -104,6 +104,7 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 | `-compass on\|off` | Toggle compass overlay. |
 | `-damagetracker` | Open damage tracker gump. |
 | `-dressagent <dress\|undress> \"<config name>\"` | Dress or undress using a named Dress Agent configuration. |
+| `-equipmentguru` | Analyze real and effective skills plus equipped totals, then compare target-driven loadouts from the Item Finder catalog. Set minimum or keep-current targets and individual resist or regeneration goals. Results refresh when **Analyze gear** is clicked. |
 | `-friendsfloater` | Open friends list floater. |
 | `-globalchat` | Toggle UOAlive channel chat with View/Send selectors for Global, Trade, Events, Help, LFG, Guild and Party. All shows public channels. Channel tags, messages and selectors share channel colors; player names retain individual colors. Closing disables automatic opening until reopened. |
 | `-guildchat` | Toggle Guild and Alliance Chat; closing disables automatic opening until reopened. |
@@ -121,11 +122,10 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 | `-gumpopacityjournal <0-100>` | Gump opacity: journal. |
 | `-gumpopacitypaperdoll <0-100>` | Gump opacity: paperdoll background. |
 | `-gumpopacityslayer <0-100>` | Gump opacity: paperdoll slayer bar. |
-| `-gumptheme [minimal\|classic\|runestone\|oakandiron\|dark\|royal\|forest\|dungeon\|water\|snow\|heartwoodsanctuary\|termur\|kotl\|tazuo\|britannia\|trinsic\|minoc\|blackthorn\|obsidian\|doom\|midnight\|necro\|ornate\|chronicle\|arcane\|relic\|mariner\|gildedgrove\|aetherglass\|celestial\|exodus\|blood\|hildebrandt\|hdstone\|hdwood\|hdmetal\|hdmarble\|hdglass\|hdstainedglass\|next]` | Theme supported utility, HUD, tracker, grid-container, journal and modern chat gumps. |
+| `-gumptheme [Minimal\|Stone\|Wood\|Heartwood\|TazUO\|Necropolis\|Ornate\|BritannianChronicle\|MoonglowArcane\|TerMurRelic\|MarinersChart\|GildedGrove\|Aetherglass\|Celestial\|Exodus\|BloodOath\|Hildebrandt\|HdStone\|HdWood\|HdMetal\|HdMarble\|HdGlass\|HdStainedGlass\|SovereignGold\|LunarSilver\|DragonEmber\|GlacialCrown\|VerdantCathedral\|AstralObservatory\|CrimsonVelvet\|PearlSanctum\|SunkenTreasury\|RunicObsidian\|AmberAlchemist\|IvoryCitadel\|JadeDynasty\|Stormforged\|RoseQuartzCourt\|SapphireReliquary\|AncientSandstone\|Nocturne\|PhoenixImperial\|PrismaticVault\|EternalEclipse\|next]` | Theme supported utility, HUD, tracker, grid-container, journal and modern chat gumps. |
+| `-itemfinder [query]` | Open Universal Item Finder or run a query against its persistent catalog. Area scans include reachable nearby containers and their inner containers, but do not open books as containers; books remain searchable items. Supports text, numeric properties, NOT, and count groups such as `2of(hci>=10,di>=20,ssi>=10)`. |
 | `-musicmode original\|new\|mixed\|rescan` | Choose original/new/mixed music, or scan Music/Digital for newly added MP3s. |
 | `-musicplayer` | Open or close the auto-started music/radio player with playlist favorites; login starts in mini layout. |
-| `-equipmentguru` | Analyze real and effective skills plus equipped totals, then compare target-driven loadouts from the Item Finder catalog. Set minimum or keep-current targets and individual resist or regeneration goals. Results refresh when **Analyze gear** is clicked. |
-| `-itemfinder [query]` | Open Universal Item Finder or run a query against its persistent catalog. Area scans include reachable nearby containers and their inner containers, but do not open books as containers; books remain searchable items. Supports text, numeric properties, NOT, and count groups such as `2of(hci>=10,di>=20,ssi>=10)`. |
 | `-nearbychat [clear]` | Toggle Nearby Chat with search and filters, or clear its history. Closing disables automatic opening until reopened. |
 | `-openjournal` | Open journal. |
 | `-options` | Open modern options gump. |
@@ -141,18 +141,6 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 | `-timerhud on\|off` | Generic countdown HUD. |
 | `-toast <text>` | Show a test toast. |
 | `-toastanchor` | Move or resize the top-center, theme-aware toast stack; right-click to save. |
-
-### Games
-
-| Command and usage | Description |
-| --- | --- |
-| `-chess [path <stockfish.exe>]` | Open chess for local two-player play or a computer opponent. A separate Stockfish executable is required for move validation in both modes. Place it beside the client or set its path with `-chess path <stockfish.exe>`. |
-
-#### Setting up Stockfish
-
-1. Download and extract the Windows x86-64 build from the [official Stockfish download page](https://stockfishchess.org/download/). Stockfish is not bundled with tazUO.
-2. Put the executable beside `ClassicUO.exe` and name it `stockfish.exe`. Alternatively, enter `-chess path "C:\Games\Stockfish\stockfish.exe"` with its actual full path; repeat this after restarting the client.
-3. Enter `-chess` and choose **Play Stockfish** or **Two players**. Both modes use Stockfish to validate moves. Two-player play is local to one client, not networked.
 
 ### Visual
 
@@ -172,6 +160,7 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 | `-daycycle on\|off [30-3600 seconds]` | Continuously preview day, dusk, night, dawn, ambience, and shadows. |
 | `-dmgtype on\|off` | Color damage by type. |
 | `-durfloater on\|off` | Durability floater. |
+| `-enhancements` | Graphics, weather, interface themes, chat mentions and settings history. |
 | `-environment` | Open clickable weather, season, ambience, light and scenery controls. |
 | `-envshowcase on\|off` | Cycle shuffled 10-second season/weather scenes, each with a full day/night rotation. |
 | `-envshowcasebeautiful on\|off` | Rotate through curated cinematic season, weather, light, ambience, and shadow scenes. |
@@ -253,6 +242,7 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 | Command and usage | Description |
 | --- | --- |
 | `-alertcenter` | Open Alert Center history, active alerts, category/severity filters, snooze, mute, and source controls. `-alerts` is an alias. |
+| `-alerts` | Alias for -alertcenter: open alert history, filters and severity settings. |
 | `-alertsound <sfx#>` | Sound played on alerts. |
 | `-buffexpire on\|off` | Toast on buff expiring. |
 | `-hiddenwatch on\|off` | Alert when hidden status changes. |
@@ -291,6 +281,12 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 | `-spawntimer on\|off` | Track mob spawn timers. |
 | `-updatedebug on\|off` | Toggle update-checker debug log. |
 | `-version` | Print client version. |
+
+### Games
+
+| Command and usage | Description |
+| --- | --- |
+| `-chess [path <stockfish.exe>]` | Open chess for local two-player play or a computer opponent. A separate Stockfish executable is required for move validation in both modes. Place it beside the client or set its path with `-chess path <stockfish.exe>`. |
 
 ### Misc
 
@@ -358,8 +354,18 @@ Open `-globalchat` and choose a **View** filter and a **Send** channel. **All** 
 | Guild | `\<message>` |
 | Party | `/<message>` (requires party membership) |
 
-These are channel posting commands, separate from the 256 built-in commands prefixed with `-`.
+These are channel posting commands, separate from the 258 built-in commands prefixed with `-`.
 
 Backpack and container grid views also offer **Sort by Equipment Layer** in their sort menu. Non-equipment sorts last; locked item slots stay in place. Global Chat, Guild Chat and Nearby Speech windows restore after login when previously left open.
 
 _This page follows the active command registrations and descriptions included in TazUO MW Edition 0.6.1._
+
+## 0.6.2 beta options
+
+Open `-enhancements` for graphics, weather, interface scaling and themes, chat mentions, spell detail and settings history. Each category scrolls independently.
+
+Open `-gumpthemes` to preview individual themes, mark favorites and enable **Rotate themes daily**. Rotation advances once per local day, or at next login; per-window theme overrides stay fixed. Palette-only themes were retired; existing IDs remain reserved. There are 44 selectable themes. The command accepts theme names with spaces, hyphens or underscores, plus existing aliases.
+
+**Options → General** includes permanent healthbar drag filters with individual modifier overrides and **Razor Enhanced** plugin selection on Windows. Plugin selection preserves other settings and requires a client restart.
+
+Restock Agent now offers a move and shortage preview before execution.
