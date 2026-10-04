@@ -135,7 +135,7 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 | `-perfhud on\|off` | Performance HUD (FPS/ping/GC). |
 | `-pinghud on\|off` | Ping display HUD. |
 | `-playerinfo` | Open player info floater. |
-| `-speechhistory` | Alias for `-nearbychat`. |
+| `-speechhistory [clear]` | Alias for `-nearbychat`; optionally clear nearby speech history. |
 | `-spellbook` | Open spellbook. |
 | `-summary` | Show session summary. |
 | `-timerhud on\|off` | Generic countdown HUD. |
@@ -358,7 +358,7 @@ These are channel posting commands, separate from the 258 built-in commands pref
 
 Backpack and container grid views also offer **Sort by Equipment Layer** in their sort menu. Non-equipment sorts last; locked item slots stay in place. Global Chat, Guild Chat and Nearby Speech windows restore after login when previously left open.
 
-_This page follows the active command registrations and descriptions included in TazUO MW Edition 0.6.1._
+_This page follows the active command registrations and descriptions included in TazUO MW Edition 0.6.2 beta._
 
 ## 0.6.2 beta options
 
@@ -369,3 +369,5 @@ Open `-gumpthemes` to preview individual themes, mark favorites and enable **Rot
 **Options → General** includes permanent healthbar drag filters with individual modifier overrides and **Razor Enhanced** plugin selection on Windows. Plugin selection preserves other settings and requires a client restart.
 
 Restock Agent now offers a move and shortage preview before execution.
+
+See the [0.6.2 beta guide](0.6.2-Beta-Guide) for detailed setup and the illustrated theme catalog.
