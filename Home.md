@@ -1,14 +1,20 @@
 # TazUO MW Edition wiki
 
-TazUO MW Edition is a custom Ultima Online client based on the legacy 4.5.22.0 release of tazUO. The current beta is **0.6.2 beta**; the latest stable release is **0.6.1**.
+TazUO MW Edition is a custom Ultima Online client based on the legacy 4.5.22.0 release of tazUO. The current beta is **0.6.2 beta update 1** (Windows file version **0.6.2.1**); the latest stable release is **0.6.1**.
 
 - [Download 0.6.2 beta](https://github.com/mike-walker-uo/tazUO-MW-Edition/releases/tag/0.6.2-beta)
 - [Download stable 0.6.1](https://github.com/mike-walker-uo/tazUO-MW-Edition/releases/tag/0.6.1)
 - [Installation and feature overview](https://github.com/mike-walker-uo/tazUO-MW-Edition/blob/main/README.md)
-- [Client Commands](Client-Commands): all 258 built-in chat commands, with usage and descriptions
+- [Client Commands](Client-Commands): all 259 built-in chat commands, with usage and descriptions
 - [0.6.2 beta guide](0.6.2-Beta-Guide): enhancements, themes, healthbar filters and Razor Enhanced setup
 
-## New in 0.6.2 beta
+## New in 0.6.2 beta update 1
+
+- **Magnifier:** illustrated UO-style mouse lens, 1×–4× zoom, exact central crosshair, opaque image, optional smoothing and Escape dismissal. Activate with `-magnifier` or a ClientCommand macro hotkey.
+- **4K graphics:** new pixel art scaling with adjustable sharpness, plus optional adjustable world FXAA. Text, healthbars and UI stay sharp.
+- **Body scaling:** defaults off; saved character settings are retained. Enable explicitly with `-bodyscale on`.
+
+## New in the original 0.6.2 beta
 
 - **Illustrated themes:** 20 new premium styles plus Eternal Eclipse, with accurate previews, favorites, per-window overrides and optional daily rotation. There are 44 selectable themes; Minimal and TazUO remain available.
 - **Graphics and effects:** optional particle budgeting and texture caching, soft particle contacts, linear-light compositing, selective bloom, coordinated lighting, grounding shadows and local art packs. Spell effects have separate intensity, density and glow controls, plus classic/enhanced previews.
@@ -22,7 +28,7 @@ TazUO MW Edition is a custom Ultima Online client based on the legacy 4.5.22.0 r
 
 Open **Options → Enhancements** or enter `-enhancements`. Browse themes with `-gumpthemes`.
 
-[Windows validation](https://github.com/mike-walker-uo/tazUO-MW-Edition/actions/runs/37198178029) passed 801 unit tests, Windows x64 publish and packaged SDL3 runtime checks.
+[Windows validation](https://github.com/mike-walker-uo/tazUO-MW-Edition/actions/runs/37212036734) passed 818 unit tests (0 failed, 0 skipped), Windows x64 publish, both new shader compilations and packaged SDL3/shader checks.
 
 ## Client tools
 
@@ -35,6 +41,7 @@ Open **Options → Enhancements** or enter `-enhancements`. Browse themes with `
 | Alert Center | `-alertcenter` | Review alerts with filters, history, snooze and mute controls. |
 | Channel chat | `-globalchat` | View/send Global, Trade, Events, Help, LFG, Guild and Party messages. |
 | Nearby Chat | `-nearbychat` | Search and filter nearby speech history. |
+| Magnifying glass | `-magnifier` | Toggle the cursor lens; choose 1×–4× zoom and use Escape to dismiss it. |
 | Command palette | `-commands` | Search built-in commands and their usage. |
 | Chess | `-chess` | Local two-player or computer chess using a separately installed Stockfish executable. |
 

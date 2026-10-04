@@ -1,6 +1,6 @@
 # Client Commands
 
-TazUO MW Edition 0.6.2 beta provides 258 built-in chat commands. Enter a command in the in-game chat box with a leading `-`.
+TazUO MW Edition 0.6.2 beta provides 259 built-in chat commands. Enter a command in the in-game chat box with a leading `-`.
 
 Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 
@@ -124,6 +124,7 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 | `-gumpopacityslayer <0-100>` | Gump opacity: paperdoll slayer bar. |
 | `-gumptheme [Minimal\|Stone\|Wood\|Heartwood\|TazUO\|Necropolis\|Ornate\|BritannianChronicle\|MoonglowArcane\|TerMurRelic\|MarinersChart\|GildedGrove\|Aetherglass\|Celestial\|Exodus\|BloodOath\|Hildebrandt\|HdStone\|HdWood\|HdMetal\|HdMarble\|HdGlass\|HdStainedGlass\|SovereignGold\|LunarSilver\|DragonEmber\|GlacialCrown\|VerdantCathedral\|AstralObservatory\|CrimsonVelvet\|PearlSanctum\|SunkenTreasury\|RunicObsidian\|AmberAlchemist\|IvoryCitadel\|JadeDynasty\|Stormforged\|RoseQuartzCourt\|SapphireReliquary\|AncientSandstone\|Nocturne\|PhoenixImperial\|PrismaticVault\|EternalEclipse\|next]` | Theme supported utility, HUD, tracker, grid-container, journal and modern chat gumps. |
 | `-itemfinder [query]` | Open Universal Item Finder or run a query against its persistent catalog. Area scans include reachable nearby containers and their inner containers, but do not open books as containers; books remain searchable items. Supports text, numeric properties, NOT, and count groups such as `2of(hci>=10,di>=20,ssi>=10)`. |
+| `-magnifier [on\|off\|toggle\|1\|2\|3\|4\|next\|prev\|status]` | Toggle a circular UO-style magnifying glass with a precise crosshair; choose 1x to 4x zoom. |
 | `-musicmode original\|new\|mixed\|rescan` | Choose original/new/mixed music, or scan Music/Digital for newly added MP3s. |
 | `-musicplayer` | Open or close the auto-started music/radio player with playlist favorites; login starts in mini layout. |
 | `-nearbychat [clear]` | Toggle Nearby Chat with search and filters, or clear its history. Closing disables automatic opening until reopened. |
@@ -354,7 +355,7 @@ Open `-globalchat` and choose a **View** filter and a **Send** channel. **All** 
 | Guild | `\<message>` |
 | Party | `/<message>` (requires party membership) |
 
-These are channel posting commands, separate from the 258 built-in commands prefixed with `-`.
+These are channel posting commands, separate from the 259 built-in commands prefixed with `-`.
 
 Backpack and container grid views also offer **Sort by Equipment Layer** in their sort menu. Non-equipment sorts last; locked item slots stay in place. Global Chat, Guild Chat and Nearby Speech windows restore after login when previously left open.
 
@@ -370,4 +371,4 @@ Open `-gumpthemes` to preview individual themes, mark favorites and enable **Rot
 
 Restock Agent now offers a move and shortage preview before execution.
 
-See the [0.6.2 beta guide](0.6.2-Beta-Guide) for detailed setup and the illustrated theme catalog.
+Update 1 adds `-magnifier`, optional world FXAA, pixel art filter sharpness and smooth lens sampling. Body scaling defaults off unless enabled by saved settings. See the [beta guide](0.6.2-Beta-Guide) for hotkey and graphics setup.
