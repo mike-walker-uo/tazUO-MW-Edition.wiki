@@ -1,12 +1,20 @@
 # TazUO MW Edition wiki
 
-TazUO MW Edition is a custom Ultima Online client based on the legacy 4.5.22.0 release of tazUO. The current beta is **0.6.2 beta update 1** (Windows file version **0.6.2.1**); the latest stable release is **0.6.1**.
+TazUO MW Edition is a custom Ultima Online client based on the legacy 4.5.22.0 release of tazUO. The current beta is **0.6.2 beta update 2** (Windows file version **0.6.2.2**); the latest stable release is **0.6.1**.
 
 - [Download 0.6.2 beta](https://github.com/mike-walker-uo/tazUO-MW-Edition/releases/tag/0.6.2-beta)
 - [Download stable 0.6.1](https://github.com/mike-walker-uo/tazUO-MW-Edition/releases/tag/0.6.1)
 - [Installation and feature overview](https://github.com/mike-walker-uo/tazUO-MW-Edition/blob/main/README.md)
 - [Client Commands](Client-Commands): all 259 built-in chat commands, with usage and descriptions
 - [0.6.2 beta guide](0.6.2-Beta-Guide): enhancements, themes, healthbar filters and Razor Enhanced setup
+
+## New in 0.6.2 beta update 2
+
+- **Original chat:** `-nativechat open` opens the original UOAlive Global Chat in either replacement mode without changing the saved setting. Bare `[c` opens native history when replacement is enabled; `[c message` still posts.
+- **Graphics fixes:** prevent black hues after disabling linear-light composition and cover fog to viewport edges while zooming/scaling.
+- **Alerts:** pet loyalty checks require rename permission; bandage warnings stay quiet for non-users. Pet/bandage sounds respect mute and snooze.
+- **Equipment bar:** restore a shield displaced by a two-handed weapon when switching back to a one-handed weapon or spellbook; preserve another equipped off-hand item.
+- **Reliability:** atomic layout saves; bounded and resize-aware chat; cancellable main-thread map loading; fewer repeated grid scans; session resets; corrected frame metrics; quoted marker CSV with multiline names and preserved zoom.
 
 ## New in 0.6.2 beta update 1
 
@@ -28,7 +36,7 @@ TazUO MW Edition is a custom Ultima Online client based on the legacy 4.5.22.0 r
 
 Open **Options → Enhancements** or enter `-enhancements`. Browse themes with `-gumpthemes`.
 
-[Windows validation](https://github.com/mike-walker-uo/tazUO-MW-Edition/actions/runs/37212036734) passed 818 unit tests (0 failed, 0 skipped), Windows x64 publish, both new shader compilations and packaged SDL3/shader checks.
+[Windows validation](https://github.com/mike-walker-uo/tazUO-MW-Edition/actions/runs/37382526034) passed 892 unit tests (0 failed, 0 skipped), Windows x64 publish, shader compilation and packaged SDL3/shader checks.
 
 ## Client tools
 

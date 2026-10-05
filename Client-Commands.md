@@ -317,7 +317,7 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 | `-lastmsg` | Replay last journal message. |
 | `-loadout` | Save/load equipment loadouts. |
 | `-mute <name>` | Mute a player. |
-| `-nativechat on\|off` | Replace recognized server global-chat gumps. |
+| `-nativechat on\|off\|open` | Replace server global-chat gumps; open shows the original chat without changing the preference. |
 | `-note <text>` | Add a personal note. |
 | `-notorietywatch on\|off` | Watch notoriety changes. |
 | `-offscreenarrow on\|off` | Arrow indicator for off-screen mobs. |
@@ -342,6 +342,8 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 | `-wparrow on\|off` | Waypoint arrow toggle. |
 
 ## UOAlive chat channels
+
+Use `-nativechat open` to open the original UOAlive chat once, regardless of replacement mode. `-nativechat on` enables replacement; `-nativechat off` allows original chat gumps. Bare `[c` opens native history when replacement is enabled, or requests server chat when disabled. Posting commands below remain unchanged.
 
 Open `-globalchat` and choose a **View** filter and a **Send** channel. **All** includes Global, Trade, Events, Help and LFG; Guild and Party use separate views. The client sends the appropriate command when you press Enter:
 
