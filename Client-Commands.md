@@ -107,7 +107,7 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 | `-dressagent <dress\|undress> \"<config name>\"` | Dress or undress using a named Dress Agent configuration. |
 | `-equipmentguru` | Analyze real and effective skills plus equipped totals, then compare target-driven loadouts from the Item Finder catalog. Set minimum or keep-current targets and individual resist or regeneration goals. Results refresh when **Analyze gear** is clicked. |
 | `-friendsfloater` | Open friends list floater. |
-| `-globalchat` | Toggle UOAlive channel chat with View/Send selectors for Global, Trade, Events, Help, LFG, Guild and Party. All shows public channels. Channel tags, messages and selectors share channel colors; player names retain individual colors. Closing disables automatic opening until reopened. |
+| `-globalchat` | Toggle channel chat, including Pariah. Global combines public channels; Settings optionally include received Guild/Party messages, change message backgrounds and customize colors. Commands offers Write shortcuts. Closing disables automatic opening until reopened. |
 | `-guildchat` | Toggle Guild and Alliance Chat; closing disables automatic opening until reopened. |
 | `-gumpopacity <all\|custom\|paperdoll\|durability\|container\|corpse\|gridborder\|journal\|buff\|slayer\|hovermin> <percent> \| <altscroll\|hoverboost> [on\|off\|toggle]` | Set a gump opacity option; pin separate area/percentage commands. Custom: 20-100; others: 0-100. `all` keeps grid borders and hover separate and clamps custom gumps to 20%. |
 | `-gumpopacityall <0-100>` | Set supported gump opacity values together. Custom gumps stop at 20%; grid item borders and hover settings stay unchanged. Also available in the options menu. |
@@ -344,21 +344,22 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 
 ## UOAlive chat channels
 
-Use `-nativechat open` to open the original UOAlive chat once, regardless of replacement mode. `-nativechat on` enables replacement; `-nativechat off` allows original chat gumps. Bare `[c` opens native history when replacement is enabled, or requests server chat when disabled. Posting commands below remain unchanged.
+Use `-nativechat open` to open the original UOAlive chat once, regardless of replacement mode. `-nativechat on` enables replacement; `-nativechat off` allows original chat gumps. Bare public-channel commands, including `[cp` and `[pariah`, open/select native history when replacement is enabled. With replacement disabled, commands are sent to the server. `-nativechat open` always requests the original chat.
 
-Open `-globalchat` and choose a **View** filter and a **Send** channel. **All** includes Global, Trade, Events, Help and LFG; Guild and Party use separate views. The client sends the appropriate command when you press Enter:
+Open `-globalchat` and choose a **View** filter and a **Send** channel. **Global** includes Global, Trade, Events, Help, LFG and Pariah. Guild and Party use separate views unless their inclusion in Global is enabled in Chat Settings (default off). Commands provides Write shortcuts. Settings offers light/dark message backgrounds and custom per-channel colors, saved separately per mode. Identical messages from the same sender/channel consolidate with a repeat count. The client sends the appropriate command when you press Enter:
 
 | Channel | Posting command |
 | --- | --- |
-| Global | `[c <message>` |
-| Trade | `[tc <message>` |
-| Events | `[ec <message>` |
-| Help | `[hc <message>` |
+| Global | `[c <message>` or `[chat <message>` |
+| Trade | `[tc <message>` or `[trade <message>` |
+| Events | `[ec <message>` or `[event <message>` |
+| Help | `[hc <message>` or `[help <message>` |
 | LFG | `[lfg <message>` |
+| Pariah | `[cp <message>` or `[pariah <message>` |
 | Guild | `\<message>` |
 | Party | `/<message>` (requires party membership) |
 
-These are channel posting commands, separate from the 260 built-in commands prefixed with `-`.
+These are channel posting commands, separate from the 260 built-in commands prefixed with `-`. Explicit channel commands in the native composer override Send. Automatic classification, channel access and moderation remain server-controlled. Journal persistence is unchanged.
 
 Backpack and container grid views also offer **Sort by Equipment Layer** in their sort menu. Non-equipment sorts last; locked item slots stay in place. Global Chat, Guild Chat and Nearby Speech windows restore after login when previously left open.
 

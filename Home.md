@@ -1,12 +1,18 @@
 # TazUO MW Edition wiki
 
-TazUO MW Edition is a custom Ultima Online client based on the legacy 4.5.22.0 release of tazUO. The latest stable release is **0.6.2** (Windows file version **0.6.2.3**).
+TazUO MW Edition is a custom Ultima Online client based on the legacy 4.5.22.0 release of tazUO. The latest stable release is **0.6.2** (Windows file version **0.6.2.4**).
 
 - [Download 0.6.2](https://github.com/mike-walker-uo/tazUO-MW-Edition/releases/tag/0.6.2)
 - [Full changelog since 0.6.1](https://github.com/mike-walker-uo/tazUO-MW-Edition/releases/tag/0.6.2)
 - [Installation and feature overview](https://github.com/mike-walker-uo/tazUO-MW-Edition/blob/main/README.md)
 - [Client Commands](Client-Commands): all 260 built-in chat commands, with usage and descriptions
 - [0.6.2 setup guide](0.6.2-Guide): graphics, themes, healthbar filters, inventory tools, shortcuts, soundscapes and Razor Enhanced setup
+
+## 0.6.2 update 1: October 8 chat additions
+
+Pariah is available in View/Send with `[cp` and `[pariah`. Global now combines all public channels, replacing All. Chat Settings optionally include your received Guild/Party messages (default off), select light/dark message backgrounds and customize saved channel palettes. The Commands menu offers Write shortcuts and aliases. Repeated messages from the same sender/channel consolidate with a count; saved selections migrate and `-nativechat open` still opens the original server chat.
+
+Automatic classification, channel access and moderation remain server-controlled. See the [UOAlive patch notes](https://uoalive.com/wiki/Patch_Notes:October_8_2026) and [updated chat guide](0.6.2-Guide#global-chat-and-original-server-chat).
 
 ## New since 0.6.1
 
@@ -31,7 +37,7 @@ Open **Options → Enhancements**, `-gumpthemes` or `-operations`. See the setup
 | Equipment Guru | `-equipmentguru` | Compare target-driven equipment choices using real/effective skills and cataloged gear. |
 | Restock Agent | `-restock` | Configure sources, destinations and supply targets; preview moves and check readiness. |
 | Alert Center | `-alertcenter` | Review alerts with filters, history, snooze and mute controls. |
-| Channel chat | `-globalchat` | View/send Global, Trade, Events, Help, LFG, Guild and Party messages. |
+| Channel chat | `-globalchat` | View/send Global, Trade, Events, Help, LFG, Pariah, Guild and Party messages. |
 | Nearby Chat | `-nearbychat` | Search and filter nearby speech history. |
 | Magnifying glass | `-magnifier` | Toggle the cursor lens; choose 1×–4× zoom and use Escape to dismiss it. |
 | Queued Actions | `-operations` | Review move/organize/restock progress and cancel unsent requests. |
@@ -41,7 +47,7 @@ Open **Options → Enhancements**, `-gumpthemes` or `-operations`. See the setup
 ## Improvements retained from 0.6 and 0.6.1
 
 - High-resolution login, server-selection, character-selection and loading screens; paperdoll skins and a movable tools panel.
-- UOAlive channel colors shared by tags, messages and selectors, with separate player-name colors. **All** includes public channels.
+- UOAlive channel colors shared by tags, messages and selectors, with separate player-name colors. **Global** now includes public channels, including Pariah; Guild/Party inclusion is optional.
 - Global Chat, Guild Chat and Nearby Speech restore after login when previously left open.
 - Backpack/container grids sort by equipment layer while retaining locked slots.
 - The game viewport can be resized with its blue corner handle and moved by dragging its edges when unlocked.
@@ -56,4 +62,4 @@ Back up the existing client folder and profiles before upgrading. See the [insta
 
 ## Release validation
 
-Validation: [Windows CI](https://github.com/mike-walker-uo/tazUO-MW-Edition/actions/runs/37798434039) passed **968 tests**, 0 failed and 0 skipped, shader compilation, Windows x64 publish and packaged SDL3/shader checks. No local build or live-shard/4K visual playtest was performed.
+Validation: [Windows CI](https://github.com/mike-walker-uo/tazUO-MW-Edition/actions/runs/37848555640) passed **1009 tests**, 0 failed and 0 skipped, shader compilation, Windows x64 publish and packaged SDL3/shader checks. No local build or live-shard/4K visual playtest was performed.
