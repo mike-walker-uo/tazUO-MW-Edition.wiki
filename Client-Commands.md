@@ -1,6 +1,6 @@
 # Client Commands
 
-TazUO MW Edition 0.6.2 beta provides 259 built-in chat commands. Enter a command in the in-game chat box with a leading `-`.
+TazUO MW Edition 0.6.2 provides 260 built-in chat commands. Enter a command in the in-game chat box with a leading `-`.
 
 Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 
@@ -87,6 +87,7 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 | `-corpsefade on\|off` | Fade looted corpses out. |
 | `-hidetrash on\|off` | Hide items matching trash filter. |
 | `-loothistory` | Show recent loot history. |
+| `-operations` | View queued move, organize and restock progress; cancel unsent requests. |
 | `-quickloot` | Open nearest corpse + Take All. |
 | `-readycheck` | Check configured supplies, equipped-layer baseline, insurance for unblessed/uncursed equipment, durability, weight, and backpack capacity. |
 | `-restock [run]` | Open the Restock Agent and refresh stock counts from selected source containers, or use `run` to fill configured destination containers from ordered sources immediately. |
@@ -357,13 +358,13 @@ Open `-globalchat` and choose a **View** filter and a **Send** channel. **All** 
 | Guild | `\<message>` |
 | Party | `/<message>` (requires party membership) |
 
-These are channel posting commands, separate from the 259 built-in commands prefixed with `-`.
+These are channel posting commands, separate from the 260 built-in commands prefixed with `-`.
 
 Backpack and container grid views also offer **Sort by Equipment Layer** in their sort menu. Non-equipment sorts last; locked item slots stay in place. Global Chat, Guild Chat and Nearby Speech windows restore after login when previously left open.
 
-_This page follows the active command registrations and descriptions included in TazUO MW Edition 0.6.2 beta._
+_This page follows the active command registrations and descriptions included in TazUO MW Edition 0.6.2._
 
-## 0.6.2 beta options
+## 0.6.2 options
 
 Open `-enhancements` for graphics, weather, interface scaling and themes, chat mentions, spell detail and settings history. Each category scrolls independently.
 
@@ -374,3 +375,10 @@ Open `-gumpthemes` to preview individual themes, mark favorites and enable **Rot
 Restock Agent now offers a move and shortage preview before execution.
 
 Update 1 adds `-magnifier`, optional world FXAA, pixel art filter sharpness and smooth lens sampling. Body scaling defaults off unless enabled by saved settings. See the [beta guide](0.6.2-Beta-Guide) for hotkey and graphics setup.
+
+
+## Queued operations
+
+`-operations` opens progress for Multi Move, Organizer and Restock. Cancel stops unsent requests for that operation; sent requests cannot be undone. Closing the panel does not cancel work.
+
+See the [0.6.2 setup guide](0.6.2-Guide) for container sections, comparison, shortcut assignment and regional soundscapes.

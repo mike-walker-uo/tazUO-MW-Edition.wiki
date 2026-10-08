@@ -1,42 +1,26 @@
 # TazUO MW Edition wiki
 
-TazUO MW Edition is a custom Ultima Online client based on the legacy 4.5.22.0 release of tazUO. The current beta is **0.6.2 beta update 2** (Windows file version **0.6.2.2**); the latest stable release is **0.6.1**.
+TazUO MW Edition is a custom Ultima Online client based on the legacy 4.5.22.0 release of tazUO. The latest stable release is **0.6.2** (Windows file version **0.6.2.3**).
 
-- [Download 0.6.2 beta](https://github.com/mike-walker-uo/tazUO-MW-Edition/releases/tag/0.6.2-beta)
-- [Download stable 0.6.1](https://github.com/mike-walker-uo/tazUO-MW-Edition/releases/tag/0.6.1)
+- [Download 0.6.2](https://github.com/mike-walker-uo/tazUO-MW-Edition/releases/tag/0.6.2)
+- [Full changelog since 0.6.1](https://github.com/mike-walker-uo/tazUO-MW-Edition/releases/tag/0.6.2)
 - [Installation and feature overview](https://github.com/mike-walker-uo/tazUO-MW-Edition/blob/main/README.md)
-- [Client Commands](Client-Commands): all 259 built-in chat commands, with usage and descriptions
-- [0.6.2 beta guide](0.6.2-Beta-Guide): enhancements, themes, healthbar filters and Razor Enhanced setup
+- [Client Commands](Client-Commands): all 260 built-in chat commands, with usage and descriptions
+- [0.6.2 setup guide](0.6.2-Guide): graphics, themes, healthbar filters, inventory tools, shortcuts, soundscapes and Razor Enhanced setup
 
-## New in 0.6.2 beta update 2
+## New since 0.6.1
 
-- **Original chat:** `-nativechat open` opens the original UOAlive Global Chat in either replacement mode without changing the saved setting. Bare `[c` opens native history when replacement is enabled; `[c message` still posts.
-- **Graphics fixes:** prevent black hues after disabling linear-light composition and cover fog to viewport edges while zooming/scaling.
-- **Alerts:** pet loyalty checks require rename permission; bandage warnings stay quiet for non-users. Pet/bandage sounds respect mute and snooze.
-- **Equipment bar:** restore a shield displaced by a two-handed weapon when switching back to a one-handed weapon or spellbook; preserve another equipped off-hand item.
-- **Reliability:** atomic layout saves; bounded and resize-aware chat; cancellable main-thread map loading; fewer repeated grid scans; session resets; corrected frame metrics; quoted marker CSV with multiline names and preserved zoom.
+- **Graphics:** UO magnifying glass with 1×–4× zoom, crosshair and Escape dismissal; pixel art scaling and optional world FXAA; improved lighting, particles and local artwork packs. Fixed black hues after disabling linear-light composition and fog gaps at viewport edges.
+- **Themes and options:** 21 illustrated premium themes, previews, favorites, per-window overrides and daily rotation; independent UI scaling, corrected Enhancements pages and saved settings history.
+- **Inventory:** bulk selection, configurable grid sections, parent breadcrumbs, one-gump tooltip-style item comparison with pin/unpin, ground-drop previews and Restock move/shortage previews. Locked slots remain fixed.
+- **Actions:** counter cells for skills, weapon abilities, macros and loadouts; direct Ctrl+Shift+click shortcut assignment; compact status layouts and Keep existing cooldown rules.
+- **Maps and travel:** cancellable map loading, marker names at every zoom, quoted marker CSV and clearly identified/preferred World Explorer sources.
+- **Chat and alerts:** `-nativechat open`, mention highlighting, bounded/resizable history, relevant pet/bandage alerts and shield restoration after two-handed weapons.
+- **Performance:** incremental observed inventory search, shared counts, background screenshot encoding, atomic layout saves and parser/resource/collection fixes.
+- **Immersion:** improved weather, wind, seasonal scenery, regional soundscape presets and optional local regional audio packs.
+- **Razor Enhanced:** Windows plugin picker saves its path to settings.json while preserving other settings.
 
-## New in 0.6.2 beta update 1
-
-- **Magnifier:** illustrated UO-style mouse lens, 1×–4× zoom, exact central crosshair, opaque image, optional smoothing and Escape dismissal. Activate with `-magnifier` or a ClientCommand macro hotkey.
-- **4K graphics:** new pixel art scaling with adjustable sharpness, plus optional adjustable world FXAA. Text, healthbars and UI stay sharp.
-- **Body scaling:** defaults off; saved character settings are retained. Enable explicitly with `-bodyscale on`.
-
-## New in the original 0.6.2 beta
-
-- **Illustrated themes:** 20 new premium styles plus Eternal Eclipse, with accurate previews, favorites, per-window overrides and optional daily rotation. There are 44 selectable themes; Minimal and TazUO remain available.
-- **Graphics and effects:** optional particle budgeting and texture caching, soft particle contacts, linear-light compositing, selective bloom, coordinated lighting, grounding shadows and local art packs. Spell effects have separate intensity, density and glow controls, plus classic/enhanced previews.
-- **Weather and ambience:** ambient schedules by biome, season and time; compatible weather transitions; world-anchored fog; shared wind; seasonal details; regional sound beds; separate flash, thunder and shake controls.
-- **Interface:** independent UI/text scaling, clearer resize/lock grips, search synonyms and corrected scrolling in the Enhancements window.
-- **Healthbar drag selection:** one permanent notoriety filter, with individual modifier-key overrides. The B button was removed from healthbars.
-- **Restocking:** preview planned moves and shortages; overlapping rules no longer reserve the same stock twice.
-- **Chat and settings:** configurable local mention highlighting and settings history with selective undo.
-- **Razor Enhanced:** pick the plugin on Windows and save its path to `settings.json`; restart to load it.
-- **Reliability:** two bug/performance audit passes covering parsing, packet writing, streaming, resource lifetimes, retained references, animation/map validation and culture-sensitive item properties.
-
-Open **Options → Enhancements** or enter `-enhancements`. Browse themes with `-gumpthemes`.
-
-[Windows validation](https://github.com/mike-walker-uo/tazUO-MW-Edition/actions/runs/37382526034) passed 892 unit tests (0 failed, 0 skipped), Windows x64 publish, shader compilation and packaged SDL3/shader checks.
+Open **Options → Enhancements**, `-gumpthemes` or `-operations`. See the setup guide for full usage. Replace complete client files and back up your client folder/profiles before upgrading.
 
 ## Client tools
 
@@ -50,6 +34,7 @@ Open **Options → Enhancements** or enter `-enhancements`. Browse themes with `
 | Channel chat | `-globalchat` | View/send Global, Trade, Events, Help, LFG, Guild and Party messages. |
 | Nearby Chat | `-nearbychat` | Search and filter nearby speech history. |
 | Magnifying glass | `-magnifier` | Toggle the cursor lens; choose 1×–4× zoom and use Escape to dismiss it. |
+| Queued Actions | `-operations` | Review move/organize/restock progress and cancel unsent requests. |
 | Command palette | `-commands` | Search built-in commands and their usage. |
 | Chess | `-chess` | Local two-player or computer chess using a separately installed Stockfish executable. |
 
@@ -68,3 +53,7 @@ Open **Options → Enhancements** or enter `-enhancements`. Browse themes with `
 The Windows client uses **.NET Framework 4.7.2** and a pinned **FNA/SDL3** runtime for Razor Enhanced compatibility. Extract the complete release ZIP into the client folder; keep its `x64` runtime directory intact.
 
 Back up the existing client folder and profiles before upgrading. See the [installation instructions](https://github.com/mike-walker-uo/tazUO-MW-Edition/blob/main/README.md#installation), [Razor Enhanced setup](0.6.2-Beta-Guide#razor-enhanced-plugin-selection) and [Stockfish setup](https://github.com/mike-walker-uo/tazUO-MW-Edition/blob/main/README.md#chess-and-stockfish-setup).
+
+## Release validation
+
+Validation: [Windows CI](https://github.com/mike-walker-uo/tazUO-MW-Edition/actions/runs/37798434039) passed **968 tests**, 0 failed and 0 skipped, shader compilation, Windows x64 publish and packaged SDL3/shader checks. No local build or live-shard/4K visual playtest was performed.
