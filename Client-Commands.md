@@ -1,6 +1,6 @@
 # Client Commands
 
-TazUO MW Edition 0.6.2 provides 260 built-in chat commands. Enter a command in the in-game chat box with a leading `-`.
+TazUO MW Edition 0.6.3 beta provides 261 built-in chat commands. Enter a command in the in-game chat box with a leading `-`.
 
 Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 
@@ -87,7 +87,7 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 | `-corpsefade on\|off` | Fade looted corpses out. |
 | `-hidetrash on\|off` | Hide items matching trash filter. |
 | `-loothistory` | Show recent loot history. |
-| `-operations` | View queued move, organize and restock progress; cancel unsent requests. |
+| `-operations [on\|off]` | Open queued-action details manually; on/off enables/disables automatic opening (default off, saved per character). Off also closes the panel without cancelling transfers. |
 | `-quickloot` | Open nearest corpse + Take All. |
 | `-readycheck` | Check configured supplies, equipped-layer baseline, insurance for unblessed/uncursed equipment, durability, weight, and backpack capacity. |
 | `-restock [run]` | Open the Restock Agent and refresh stock counts from selected source containers, or use `run` to fill configured destination containers from ordered sources immediately. |
@@ -162,6 +162,7 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 | `-daycycle on\|off [30-3600 seconds]` | Continuously preview day, dusk, night, dawn, ambience, and shadows. |
 | `-dmgtype on\|off` | Color damage by type. |
 | `-durfloater on\|off` | Durability floater. |
+| `-fly [on\|off\|toggle\|status]` | Toggle local exploration flight as a bird; steer with right mouse/WASD/arrows, Q/E adjusts height, Shift speeds up, wheel zooms and Esc exits. Character stays in place and remains vulnerable. |
 | `-enhancements` | Graphics, weather, interface themes, chat mentions and settings history. |
 | `-environment` | Open clickable weather, season, ambience, light and scenery controls. |
 | `-envshowcase on\|off` | Cycle shuffled 10-second season/weather scenes, each with a full day/night rotation. |
@@ -359,11 +360,11 @@ Open `-globalchat` and choose a **View** filter and a **Send** channel. **Global
 | Guild | `\<message>` |
 | Party | `/<message>` (requires party membership) |
 
-These are channel posting commands, separate from the 260 built-in commands prefixed with `-`. Explicit channel commands in the native composer override Send. Automatic classification, channel access and moderation remain server-controlled. Journal persistence is unchanged.
+These are channel posting commands, separate from the 261 built-in commands prefixed with `-`. Explicit channel commands in the native composer override Send. Automatic classification, channel access and moderation remain server-controlled. Journal persistence is unchanged.
 
 Backpack and container grid views also offer **Sort by Equipment Layer** in their sort menu. Non-equipment sorts last; locked item slots stay in place. Global Chat, Guild Chat and Nearby Speech windows restore after login when previously left open.
 
-_This page follows the active command registrations and descriptions included in TazUO MW Edition 0.6.2._
+_This page follows the active command registrations and descriptions included in TazUO MW Edition 0.6.3 beta._
 
 ## 0.6.2 options
 
@@ -380,6 +381,14 @@ Update 1 adds `-magnifier`, optional world FXAA, pixel art filter sharpness and 
 
 ## Queued operations
 
-`-operations` opens progress for Multi Move, Organizer and Restock. Cancel stops unsent requests for that operation; sent requests cannot be undone. Closing the panel does not cancel work.
+`-operations` opens progress for Multi Move, Organizer and Restock. Automatic opening defaults off in 0.6.3 beta: `-operations on` enables it, `-operations off` disables and closes it; this is saved per character. Cancel stops unsent requests for that operation; sent requests cannot be undone. Closing the panel does not cancel work. An optional **Compact item transfer indicator** under Options → Enhancements → Interface & themes defaults off; clicking it opens details.
 
 See the [0.6.2 setup guide](0.6.2-Guide) for container sections, comparison, shortcut assignment and regional soundscapes.
+
+## Exploration flight (0.6.3 beta)
+
+`-fly` toggles exploration. Right mouse / WASD / arrows steer; Q rises, E descends, Shift speeds up, wheel zooms, Esc returns. Flight starts at the character's Z, takes off, then holds a fixed height across terrain. Pressing Q/E overrides takeoff. Enter or clicking the bottom composer enables typing and pauses steering. Ambience overlays are suspended in flight. Set a **ToggleExploration** macro hotkey under Options → Macros. Logout, map/profile changes and death end exploration. Your character stays in place and can still be attacked; only nearby live entities are available.
+
+## Graphics and music additions (0.6.3 beta)
+
+Options → Enhancements → Graphics offers **Crisp Classic**, **Balanced**, **Smooth**, previous-settings restore and **Live Before / After comparison**. **Keep after** saves; Cancel/Esc closes the preview. **Preserve fine detail (%)** controls FXAA protection. Point filtering and AA off retain native UO art; UI text and healthbars stay sharp. **Combat music crossfade** under Weather & ambience supports 0–1000 ms (default 350); peace music resumes after war mode.
