@@ -5,14 +5,16 @@ TazUO MW Edition is a custom Ultima Online client based on the legacy 4.5.22.0 r
 - [Download 0.6.2](https://github.com/mike-walker-uo/tazUO-MW-Edition/releases/tag/0.6.2)
 - [Full changelog since 0.6.1](https://github.com/mike-walker-uo/tazUO-MW-Edition/releases/tag/0.6.2)
 - [Installation and feature overview](https://github.com/mike-walker-uo/tazUO-MW-Edition/blob/main/README.md)
-- [Client Commands](Client-Commands): all 261 built-in chat commands in 0.6.3 beta, with usage and descriptions
+- [Client Commands](Client-Commands): all 269 built-in chat commands in 0.6.3 beta, with usage and descriptions
 - [0.6.2 setup guide](0.6.2-Guide): graphics, themes, healthbar filters, inventory tools, shortcuts, soundscapes and Razor Enhanced setup
 
-## 0.6.3 beta
+## 0.6.3 beta — update 1
 
 [Download 0.6.3 beta](https://github.com/mike-walker-uo/tazUO-MW-Edition/releases/tag/0.6.3-beta) · [0.6.3 beta setup guide](0.6.3-Beta-Guide)
 
-New: controllable exploration bird with fixed height and Q/E altitude controls; graphics presets and live Before/After; sharper FXAA detail controls; weather viewport fixes; peace-track resume and combat crossfades; restored container counts; optional transfer indicators and an auto-popup preference; paperdoll/input cleanup; finer render hang diagnostics. The reported normal-play render hang is still under investigation. Stable 0.6.2 remains available.
+Update 1 adds destination coordinates/minimaps and four World Explorer travel cards, item protection, richer container search, a searchable/detachable equipment switcher, selective profile transfers and UI/viewport fixes. **Vendor enhancements (experimental)** combine the saved shop ledger, sales/stock tools, listing templates and Market Watch scans, pricing, alerts, charts and exports.
+
+Also included since 0.6.2: exploration bird with Q/E altitude controls, graphics presets/live Before–After, weather fixes, peace-track resume, quieter transfer progress and input/paperdoll fixes. File version **0.6.3.1**; displayed version **0.6.3-beta**. The normal-play render freeze remains under investigation. Stable 0.6.2 remains available.
 
 ## 0.6.2 update 1: October 8 chat additions
 

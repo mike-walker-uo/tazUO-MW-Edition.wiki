@@ -1,6 +1,6 @@
 # Client Commands
 
-TazUO MW Edition 0.6.3 beta provides 261 built-in chat commands. Enter a command in the in-game chat box with a leading `-`.
+TazUO MW Edition 0.6.3 beta update 1 provides 269 built-in chat commands. Enter a command in the in-game chat box with a leading `-`.
 
 Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 
@@ -360,7 +360,7 @@ Open `-globalchat` and choose a **View** filter and a **Send** channel. **Global
 | Guild | `\<message>` |
 | Party | `/<message>` (requires party membership) |
 
-These are channel posting commands, separate from the 261 built-in commands prefixed with `-`. Explicit channel commands in the native composer override Send. Automatic classification, channel access and moderation remain server-controlled. Journal persistence is unchanged.
+These are channel posting commands, separate from the 269 built-in commands prefixed with `-`. Explicit channel commands in the native composer override Send. Automatic classification, channel access and moderation remain server-controlled. Journal persistence is unchanged.
 
 Backpack and container grid views also offer **Sort by Equipment Layer** in their sort menu. Non-equipment sorts last; locked item slots stay in place. Global Chat, Guild Chat and Nearby Speech windows restore after login when previously left open.
 
@@ -387,8 +387,39 @@ See the [0.6.2 setup guide](0.6.2-Guide) for container sections, comparison, sho
 
 ## Exploration flight (0.6.3 beta)
 
-`-fly` toggles exploration. Right mouse / WASD / arrows steer; Q rises, E descends, Shift speeds up, wheel zooms, Esc returns. Flight starts at the character's Z, takes off, then holds a fixed height across terrain. Pressing Q/E overrides takeoff. Enter or clicking the bottom composer enables typing and pauses steering. Ambience overlays are suspended in flight. Set a **ToggleExploration** macro hotkey under Options → Macros. Logout, map/profile changes and death end exploration. Your character stays in place and can still be attacked; only nearby live entities are available.
+`-fly` or `-bird` toggles exploration. Right mouse / WASD / arrows steer; Q rises, E descends, Shift speeds up, wheel zooms, Esc returns. Flight starts at the character's Z, takes off, then holds a fixed height across terrain. Pressing Q/E overrides takeoff. Enter or clicking the bottom composer enables typing and pauses steering. Ambience overlays are suspended in flight. Set a **ToggleExploration** macro hotkey under Options → Macros. Logout, map/profile changes and death end exploration. Your character stays in place and can still be attacked; only nearby live entities are available.
 
 ## Graphics and music additions (0.6.3 beta)
 
 Options → Enhancements → Graphics offers **Crisp Classic**, **Balanced**, **Smooth**, previous-settings restore and **Live Before / After comparison**. **Keep after** saves; Cancel/Esc closes the preview. **Preserve fine detail (%)** controls FXAA protection. Point filtering and AA off retain native UO art; UI text and healthbars stay sharp. **Combat music crossfade** under Weather & ambience supports 0–1000 ms (default 350); peace music resumes after war mode.
+
+
+## 0.6.3 beta update 1: inventory and exploration commands
+
+| Command and usage | Description |
+| --- | --- |
+| `-bird [on\|off\|toggle\|status]` | Alias for `-fly`; use the same exploration controls. |
+| `-pick` | Choose an object from overlapping items/mobiles. Optional Ctrl+Shift-click shortcut is configurable. |
+| `-protect` | Target equipped gear or an item in your backpack to protect it from movement. |
+| `-unprotect` | Target an item to remove its saved movement protection. |
+| `-protecteditems` | Open the saved protection list, remove protection or change/reset padlock colors. |
+| `-weapons` | Open the searchable weapon/shield/talisman/spellbook switcher. Options control slayer hues, detachment, rotation and locking. Silver and Undead Slayer share a hue. |
+
+Protection blocks ordinary dragging, bulk transfers, vendor selling and assistant movement requests. The weapon switcher can still swap gear within your character/backpack. Protected item identities stay per character; server-driven loss and consumption cannot be prevented.
+
+Container search supports uppercase `AND`, `OR`, `NOT`, parentheses and quoted phrases. `a` selects all/search matches; `n` selects non-matches. Offscreen matches are included; unknown tooltip properties stay pending. Counts appear before the container breadcrumb. Move to transfers the selection; Cancel or right-click on **Multi Move** clears selection and cancels unsent moves. Closing **Queued Actions** only hides its progress window.
+
+Options → TazUO Specific → Settings transfers supports destination selection, Select all, categories and backups. Skill buttons and individual spell icons transfer separately from skill groups and other gump layouts.
+
+## Vendor enhancements (experimental)
+
+| Command and usage | Description |
+| --- | --- |
+| `-vendors [add\|update\|search\|watch\|on\|off]` | Open the ledger; add a vendor by targeting, update nearby saved vendors, open Vendor Search/Market Watch, or enable/disable illustrated vendor gumps. |
+| `-vendorwatch` | Open watched Vendor Search queries, saved scans, price tools, comparisons, alerts and CSV exports. |
+
+Add/remove saved vendors in the ledger and stand within 3 tiles to update them. Owner menus, sales history and loaded stock supply the data; skipped/incomplete updates explain what remains unknown. With no vendor selected, history, summaries, restock and stale-stock views cover all saved vendors. Named templates fill listing fields for review.
+
+Vendor Search opens through your character's **Vendor Search** context entry. Add watched item names and run **VS Scan all**. Available results record item, amount, total/unit price, seller, listing date and scan time; price tools offer comparable samples, median/range, fee estimates and threshold alerts. Server restrictions and cooldowns apply. Missing listings do not prove sales; unopened stock and unavailable values remain unknown. These enhancements are experimental.
+
+World Explorer now saves available coordinates, learns unknown arrivals after travel and shows hover minimaps when known. Choose one of four travel popup styles; moving the popup saves its position.
