@@ -426,3 +426,5 @@ Vendor Search opens through your character's **Vendor Search** context entry. Ad
 World Explorer now saves available coordinates, learns unknown arrivals after travel and shows hover minimaps when known. Choose one of four travel popup styles; moving the popup saves its position.
 
 `-vendors off` restores original server vendor windows; reopen vendor windows to apply. `-vendors on` enables the new vendor windows again.
+
+Sales tooltips preserve captured property lines and configured stat colors, repair malformed server artifact color tags and capitalize Major Artifact / Greater Artifacts. Use **Update vendors** after upgrading if old tooltips remain.

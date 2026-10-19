@@ -14,11 +14,11 @@ TazUO MW Edition is a custom Ultima Online client based on the legacy 4.5.22.0 r
 
 Update 1 adds destination coordinates/minimaps and four World Explorer travel cards, item protection, richer container search, a searchable/detachable equipment switcher, selective profile transfers and UI/viewport fixes. **Vendor enhancements (experimental)** combine the saved shop ledger, sales/stock tools, listing templates and Market Watch scans, pricing, alerts, charts and exports.
 
-Also included since 0.6.2: exploration bird with Q/E altitude controls, graphics presets/live Before–After, weather fixes, peace-track resume, quieter transfer progress and input/paperdoll fixes. File version **0.6.3.2**; displayed version **0.6.3-beta**. Stable 0.6.2 remains available.
+Also included since 0.6.2: exploration bird with Q/E altitude controls, graphics presets/live Before–After, weather fixes, peace-track resume, quieter transfer progress and input/paperdoll fixes. File version **0.6.3.3**; displayed version **0.6.3-beta**. Stable 0.6.2 remains available.
 
 ## Hotfix 1
 
-- **Vendor enhancements (experimental):** complete sold-item hover stats with item names, values and existing tooltip colors; captured stats stay saved.
+- **Vendor enhancements (experimental):** complete sold-item hover stats with item names, values and configured tooltip colors; captured stats stay saved. Repairs malformed server artifact color tags and capitalizes Major Artifact / Greater Artifacts. Use Update vendors after upgrading if old tooltips remain.
 - **Enemy radar:** ring, density and fading-beam styles, improved visibility and saved controls. **Off by default**; use `-radar options`.
 
 **Disable the new vendor windows with `-vendors off`. Reopen vendor windows to apply.**
