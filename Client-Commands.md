@@ -1,6 +1,6 @@
 # Client Commands
 
-TazUO MW Edition 0.6.3 beta update 1 provides 269 built-in chat commands. Enter a command in the in-game chat box with a leading `-`.
+TazUO MW Edition 0.6.3 beta hotfix 1 provides 270 built-in chat commands. Enter a command in the in-game chat box with a leading `-`.
 
 Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 
@@ -52,6 +52,7 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 | `-hitflash on\|off` | Brief red flash on incoming hit. |
 | `-hostileline on\|off` | Draw a line to the nearest hostile. |
 | `-hptint on\|off` | Tint mobs based on remaining HP%. |
+| `-radar on\|off\|ring\|density\|beams\|options` | Toggle enemy radar, select a style or open its controls. Off by default; uses server-known contacts. |
 | `-lastdamage` | Show last damage taken. |
 | `-lastenemy` | Re-target last attacked enemy. |
 | `-reflectcount on\|off` | Track magic reflection charges. |
@@ -360,7 +361,7 @@ Open `-globalchat` and choose a **View** filter and a **Send** channel. **Global
 | Guild | `\<message>` |
 | Party | `/<message>` (requires party membership) |
 
-These are channel posting commands, separate from the 269 built-in commands prefixed with `-`. Explicit channel commands in the native composer override Send. Automatic classification, channel access and moderation remain server-controlled. Journal persistence is unchanged.
+These are channel posting commands, separate from the 270 built-in commands prefixed with `-`. Explicit channel commands in the native composer override Send. Automatic classification, channel access and moderation remain server-controlled. Journal persistence is unchanged.
 
 Backpack and container grid views also offer **Sort by Equipment Layer** in their sort menu. Non-equipment sorts last; locked item slots stay in place. Global Chat, Guild Chat and Nearby Speech windows restore after login when previously left open.
 
@@ -394,7 +395,7 @@ See the [0.6.2 setup guide](0.6.2-Guide) for container sections, comparison, sho
 Options → Enhancements → Graphics offers **Crisp Classic**, **Balanced**, **Smooth**, previous-settings restore and **Live Before / After comparison**. **Keep after** saves; Cancel/Esc closes the preview. **Preserve fine detail (%)** controls FXAA protection. Point filtering and AA off retain native UO art; UI text and healthbars stay sharp. **Combat music crossfade** under Weather & ambience supports 0–1000 ms (default 350); peace music resumes after war mode.
 
 
-## 0.6.3 beta update 1: inventory and exploration commands
+## 0.6.3 beta hotfix 1: inventory and exploration commands
 
 | Command and usage | Description |
 | --- | --- |
@@ -423,3 +424,5 @@ Add/remove saved vendors in the ledger and stand within 3 tiles to update them. 
 Vendor Search opens through your character's **Vendor Search** context entry. Add watched item names and run **VS Scan all**. Available results record item, amount, total/unit price, seller, listing date and scan time; price tools offer comparable samples, median/range, fee estimates and threshold alerts. Server restrictions and cooldowns apply. Missing listings do not prove sales; unopened stock and unavailable values remain unknown. These enhancements are experimental.
 
 World Explorer now saves available coordinates, learns unknown arrivals after travel and shows hover minimaps when known. Choose one of four travel popup styles; moving the popup saves its position.
+
+`-vendors off` restores original server vendor windows; reopen vendor windows to apply. `-vendors on` enables the new vendor windows again.
