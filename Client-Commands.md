@@ -1,6 +1,6 @@
 # Client Commands
 
-TazUO MW Edition 0.6.3 beta hotfix 1 provides 270 built-in chat commands. Enter a command in the in-game chat box with a leading `-`.
+TazUO MW Edition 0.6.4 beta provides 274 built-in chat commands. Enter a command in the in-game chat box with a leading `-`.
 
 Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 
@@ -9,6 +9,17 @@ Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 - Run a command without arguments when you need its current state or usage guidance.
 - User-created command aliases are profile-specific and are not listed here.
 - Disabled Legion/Python scripting commands are not included.
+
+## New in 0.6.4 beta
+
+| Command and usage | Description |
+| --- | --- |
+| `-fastlogin` | Manage five named character login slots: Save current, Replace, Clear and Copy target for a desktop shortcut. |
+| `-razorscripts [reset\|status]` | Toggle the native Razor script manager; reset its layout or report window bounds. Includes search, Running only, Run/Stop/Stop All, compact mode and desktop pins. Bind Options → Macros → ToggleRazorScripts for a hotkey. |
+| `-petbuffs [on\|off]` | Open the active-pet buff/debuff monitor, enable tracking or disable it. The window also controls overhead status icons. Inferred observations are marked separately from server-confirmed statuses. |
+| `-peteffects` | Open the pet packet-capture window; target a pet, pause/clear observations and copy its report. |
+
+Desktop startup supports `ClassicUO.exe -fastlogin 1` through `-fastlogin 5`. This selects a saved slot and is separate from the in-game `-fastlogin` manager. Slot files are stored in `Data/FastLogin/slot-1.json` through `slot-5.json`; shortcut arguments contain no password.
 
 ## Command reference
 

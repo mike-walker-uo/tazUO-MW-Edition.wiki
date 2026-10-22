@@ -5,8 +5,21 @@ TazUO MW Edition is a custom Ultima Online client based on the legacy 4.5.22.0 r
 - [Download 0.6.2](https://github.com/mike-walker-uo/tazUO-MW-Edition/releases/tag/0.6.2)
 - [Full changelog since 0.6.1](https://github.com/mike-walker-uo/tazUO-MW-Edition/releases/tag/0.6.2)
 - [Installation and feature overview](https://github.com/mike-walker-uo/tazUO-MW-Edition/blob/main/README.md)
-- [Client Commands](Client-Commands): all 270 built-in chat commands in 0.6.3 beta, with usage and descriptions
+- [Client Commands](Client-Commands): all 274 built-in chat commands in 0.6.4 beta, with usage and descriptions
 - [0.6.2 setup guide](0.6.2-Guide): graphics, themes, healthbar filters, inventory tools, shortcuts, soundscapes and Razor Enhanced setup
+
+## 0.6.4 beta
+
+[Download 0.6.4 beta](https://github.com/mike-walker-uo/tazUO-MW-Edition/releases/tag/0.6.4-beta) · [0.6.4 beta setup guide](0.6.4-Beta-Guide)
+
+- **Fast login:** five named character slots, saved account/server settings and desktop shortcut targets. Compact framed panel, reliable account selection and safer character login.
+- **Razor Scripts:** native script window with search, running-only filter, Run/Stop/Stop All, compact layout, desktop pins and saved position/size. Improved resizing and reset controls.
+- **Pet buffs and debuffs:** automatic active-pet tracking, a dedicated status window and overhead icons. Combines server status packets with observed visual/sound cues; inferred effects are marked.
+- **Spell effects:** refined projectiles, impacts, area and overhead visuals. Added ground glows across supported effects, individual size/intensity controls and previews. Global ground effects switch is off by default.
+- **Party HUD:** movable window with remembered position.
+- **Performance and stability:** bounded ground rendering, throttled status refreshes, shared visual resources and login/UI fixes.
+
+File version **0.6.4.0**; displayed version **0.6.4-beta**. Stable 0.6.2 remains available.
 
 ## 0.6.3 beta — hotfix 1
 
