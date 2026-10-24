@@ -8,9 +8,16 @@ TazUO MW Edition is a custom Ultima Online client based on the legacy 4.5.22.0 r
 - [Client Commands](Client-Commands): all 274 built-in chat commands in 0.6.4 beta, with usage and descriptions
 - [0.6.2 setup guide](0.6.2-Guide): graphics, themes, healthbar filters, inventory tools, shortcuts, soundscapes and Razor Enhanced setup
 
-## 0.6.4 beta
+## 0.6.4 beta — update 1
 
 [Download 0.6.4 beta](https://github.com/mike-walker-uo/tazUO-MW-Edition/releases/tag/0.6.4-beta) · [0.6.4 beta setup guide](0.6.4-Beta-Guide)
+
+- **Viewport alignment:** fixed movement trails, ghosts, blood and corpse effects appearing away from their targets when the game viewport is moved.
+- **World overlays:** corrected target/path/range markers, pet icons and health bars, cursor badges, directional arrows and viewport HUD placement.
+- **Ambient effects:** aligned seasonal/surface particles, lights, contact shadows, terrain details and water effects with the camera.
+- **Spell/death visuals:** corrected Death Ray fallback positioning, Onslaught lighting and the death-screen vertical position.
+
+### Included in 0.6.4 beta
 
 - **Fast login:** five named character slots, saved account/server settings and desktop shortcut targets. Compact framed panel, reliable account selection and safer character login.
 - **Razor Scripts:** native script window with search, running-only filter, Run/Stop/Stop All, compact layout, desktop pins and saved position/size. Improved resizing and reset controls.
@@ -19,7 +26,7 @@ TazUO MW Edition is a custom Ultima Online client based on the legacy 4.5.22.0 r
 - **Party HUD:** movable window with remembered position.
 - **Performance and stability:** bounded ground rendering, throttled status refreshes, shared visual resources and login/UI fixes.
 
-File version **0.6.4.0**; displayed version **0.6.4-beta**. Stable 0.6.2 remains available.
+File version **0.6.4.1**; displayed version **0.6.4-beta**. Stable 0.6.2 remains available.
 
 ## 0.6.3 beta — hotfix 1
 
