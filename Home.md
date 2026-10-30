@@ -8,9 +8,13 @@ TazUO MW Edition is a custom Ultima Online client based on the legacy 4.5.22.0 r
 - [Client Commands](Client-Commands): all 274 built-in chat commands in 0.6.4 beta, with usage and descriptions
 - [0.6.2 setup guide](0.6.2-Guide): graphics, themes, healthbar filters, inventory tools, shortcuts, soundscapes and Razor Enhanced setup
 
-## 0.6.4 beta — update 1
+## 0.6.4 beta — update 2
 
 [Download 0.6.4 beta](https://github.com/mike-walker-uo/tazUO-MW-Edition/releases/tag/0.6.4-beta) · [0.6.4 beta setup guide](0.6.4-Beta-Guide)
+
+- **Vendor enhancements (experimental):** sortable sales and stock, grouped restock lists, vendor breakdowns, sold-price history and easier listing templates. Improved vendor scanning and access.
+- **Bandages:** fixed command palette thresholds and saving the automatic bandage delay.
+- **Durability:** reduced flicker during equipment updates.
 
 - **Viewport alignment:** fixed movement trails, ghosts, blood and corpse effects appearing away from their targets when the game viewport is moved.
 - **World overlays:** corrected target/path/range markers, pet icons and health bars, cursor badges, directional arrows and viewport HUD placement.
@@ -26,7 +30,7 @@ TazUO MW Edition is a custom Ultima Online client based on the legacy 4.5.22.0 r
 - **Party HUD:** movable window with remembered position.
 - **Performance and stability:** bounded ground rendering, throttled status refreshes, shared visual resources and login/UI fixes.
 
-File version **0.6.4.1**; displayed version **0.6.4-beta**. Stable 0.6.2 remains available.
+File version **0.6.4.2**; displayed version **0.6.4-beta**. Stable 0.6.2 remains available.
 
 ## 0.6.3 beta — hotfix 1
 
