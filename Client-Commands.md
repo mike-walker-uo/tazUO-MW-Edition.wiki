@@ -1,6 +1,6 @@
 # Client Commands
 
-TazUO MW Edition 0.6.4 beta update 3 provides 274 built-in chat commands. Enter a command in the in-game chat box with a leading `-`.
+TazUO MW Edition 0.6.4 beta update 4 provides 274 built-in chat commands. Enter a command in the in-game chat box with a leading `-`.
 
 Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 

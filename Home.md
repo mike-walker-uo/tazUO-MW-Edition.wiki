@@ -8,9 +8,11 @@ TazUO MW Edition is a custom Ultima Online client based on the legacy 4.5.22.0 r
 - [Client Commands](Client-Commands): all 274 built-in chat commands in 0.6.4 beta, with usage and descriptions
 - [0.6.2 setup guide](0.6.2-Guide): graphics, themes, healthbar filters, inventory tools, shortcuts, soundscapes and Razor Enhanced setup
 
-## 0.6.4 beta — update 3
+## 0.6.4 beta — update 4
 
 [Download 0.6.4 beta](https://github.com/mike-walker-uo/tazUO-MW-Edition/releases/tag/0.6.4-beta) · [0.6.4 beta setup guide](0.6.4-Beta-Guide)
+
+- **Razor Scripts:** fixed profile detection for original Razor Enhanced 1.0.0.14.
 
 - **Boats:** fixed smooth movement placing passengers at invalid coordinates.
 - **Razor Scripts:** unavailable messages identify missing Razor interfaces.
@@ -33,7 +35,7 @@ TazUO MW Edition is a custom Ultima Online client based on the legacy 4.5.22.0 r
 - **Party HUD:** movable window with remembered position.
 - **Performance and stability:** bounded ground rendering, throttled status refreshes, shared visual resources and login/UI fixes.
 
-File version **0.6.4.3**; displayed version **0.6.4-beta**. Stable 0.6.2 remains available.
+File version **0.6.4.4**; displayed version **0.6.4-beta**. Stable 0.6.2 remains available.
 
 ## 0.6.3 beta — hotfix 1
 
