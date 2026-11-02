@@ -1,6 +1,6 @@
 # Client Commands
 
-TazUO MW Edition 0.6.4 beta update 4 provides 274 built-in chat commands. Enter a command in the in-game chat box with a leading `-`.
+TazUO MW Edition 0.6.4 beta update 5 provides 274 built-in chat commands. Enter a command in the in-game chat box with a leading `-`.
 
 Examples: `-commands`, `-help bandage`, `-autobandage on`, `-spelleffects`.
 
@@ -364,19 +364,19 @@ Open `-globalchat` and choose a **View** filter and a **Send** channel. **Global
 | Channel | Posting command |
 | --- | --- |
 | Global | `[c <message>` or `[chat <message>` |
-| Trade | `[tc <message>` or `[trade <message>` |
-| Events | `[ec <message>` or `[event <message>` |
-| Help | `[hc <message>` or `[help <message>` |
+| Trade | `[ct <message>`, `[trade <message>` or `[tradechat <message>` |
+| Events | `[ce <message>`, `[events <message>` or `[eventchat <message>` |
+| Help | `[ch <message>`, `[help <message>` or `[helpchat <message>` |
 | LFG | `[lfg <message>` |
 | Pariah | `[cp <message>` or `[pariah <message>` |
 | Guild | `\<message>` |
 | Party | `/<message>` (requires party membership) |
 
-These are channel posting commands, separate from the 270 built-in commands prefixed with `-`. Explicit channel commands in the native composer override Send. Automatic classification, channel access and moderation remain server-controlled. Journal persistence is unchanged.
+These are channel posting commands, separate from the 274 built-in commands prefixed with `-`. Explicit channel commands in the native composer override Send. Automatic classification, channel access and moderation remain server-controlled. Journal persistence is unchanged.
 
 Backpack and container grid views also offer **Sort by Equipment Layer** in their sort menu. Non-equipment sorts last; locked item slots stay in place. Global Chat, Guild Chat and Nearby Speech windows restore after login when previously left open.
 
-_This page follows the active command registrations and descriptions included in TazUO MW Edition 0.6.3 beta._
+_This page follows the active command registrations and descriptions included in TazUO MW Edition 0.6.4 beta._
 
 ## 0.6.2 options
 
